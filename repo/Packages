@@ -124,6 +124,24 @@ Depiction: https://orlikking400.github.io/repo/depictions/kingmedia.html
 Icon: https://orlikking400.github.io/repo/icons/kingmedia.png
 Name: KingMedia - תמונות וסרטונים בלי הגבלה בוואטסאפ
 
+Package: com.king400.kingmedia
+Version: 1.3.1
+Architecture: iphoneos-arm64
+Maintainer: king400
+Installed-Size: 124
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: debs/com.king400.kingmedia_1.3.1_iphoneos-arm64.deb
+Size: 10084
+MD5sum: f8f96dd4230f218c19d896ded047ed26
+SHA1: 5ba027fb8eecacf9ace02b218f228d07a4069be0
+SHA256: 495ae2136eea16537190a2fb552f4a0bfda75f64ce28654d73aff50c91c91ee9
+Section: Tweaks
+Description: מבטל את הגבלת הכמות בבחירת תמונות וסרטונים לשליחה בוואטסאפ, כך שאפשר לבחור ולשלוח כמה שרוצים בבת אחת.
+Author: king400
+Depiction: https://orlikking400.github.io/repo/depictions/kingmedia.html
+Icon: https://orlikking400.github.io/repo/icons/kingmedia.png
+Name: KingMedia - תמונות וסרטונים בלי הגבלה בוואטסאפ
+
 Package: com.king400.kingrefresh
 Version: 1.0.0
 Architecture: iphoneos-arm64
