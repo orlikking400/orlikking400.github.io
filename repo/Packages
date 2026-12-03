@@ -1,3 +1,21 @@
+Package: com.king400.kingrefresh
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: king400
+Installed-Size: 180
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: debs/com.king400.kingrefresh_1.0.0_iphoneos-arm64.deb
+Size: 12016
+MD5sum: 5b9cef3639c81f002aa9dae4bd989097
+SHA1: 8787539802ebd399e5bf3fe68689d142261ba622
+SHA256: 56b9db311628ec36c7c847af638c28304b6db8e8a767af9cb206e354b9b4a4e4
+Section: Tweaks
+Description: מעיר את WhatsApp ברקע כל כמה דקות כשלא פתחת אותו, כדי שהצ'אטים יהיו מעודכנים ברגע שנכנסים.
+Author: king400
+Depiction: https://orlikking400.github.io/repo/depictions/kingrefresh.html
+Icon: https://orlikking400.github.io/repo/icons/kingrefresh.png
+Name: KingRefresh - רענון וואטסאפ ברקע
+
 Package: com.king400.kingtones
 Version: 1.0.0
 Architecture: iphoneos-arm64
