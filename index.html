@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>king400: תוכנות בעברית למחשב ולטלפון</title>
-<meta name="description" content="king400 (e844): סטודיו כתוביות ודיבוב, חותך שירים, כספת סיסמאות ו-Subtitle Slow Reader. תוכנות קוד פתוח בעברית ל-Windows ולאנדרואיד." />
+<meta name="description" content="king400 (orlikking400): סטודיו כתוביות ודיבוב, חותך שירים, כספת סיסמאות ו-Subtitle Slow Reader. תוכנות קוד פתוח בעברית ל-Windows ולאנדרואיד." />
 <meta property="og:title" content="king400: Hebrew-first apps for Windows and Android" />
 <meta property="og:description" content="Movie Studio, Song Cutter, Password Vault and Subtitle Slow Reader. Open-source, offline, Hebrew RTL." />
 <meta property="og:image" content="shots/movie-studio/3-subs-on-video.webp" />
@@ -340,7 +340,7 @@ dialog.top{margin-top:0}
 <dialog id="pal" class="top"></dialog>
 
 <script>
-const GH = 'https://github.com/e844';
+const GH = 'https://github.com/orlikking400';
 const PLAT = {
   win:{en:'Windows',he:'Windows'},
   android:{en:'Android',he:'אנדרואיד'},
@@ -696,7 +696,7 @@ function stack() {
   </div></section>`;
 }
 function footer() {
-  return `<footer><div class="wrap fb"><span>${s('made')} · <a href="${GH}" class="ltr">github.com/e844</a></span>
+  return `<footer><div class="wrap fb"><span>${s('made')} · <a href="${GH}" class="ltr">github.com/orlikking400</a></span>
     <span style="display:flex;gap:18px">${PROJECTS.map(p=>`<a href="#${p.id}">${esc(t(p.short))}</a>`).join('')}</span></div>
     <div class="smpte" aria-hidden="true">${['#c0c0c0','#c0c000','#00c0c0','#00c000','#c000c0','#c00000','#0000c0'].map(c=>`<i style="background:${c}"></i>`).join('')}</div></footer>`;
 }
