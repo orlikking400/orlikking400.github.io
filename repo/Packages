@@ -70,3 +70,21 @@ Depiction: https://orlikking400.github.io/repo/depictions/kingtones.html
 Icon: https://orlikking400.github.io/repo/icons/kingtones.png
 Name: KingTones - צלצול לכל איש קשר בוואטסאפ
 
+Package: com.king400.kingvolume
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: king400
+Installed-Size: 188
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: debs/com.king400.kingvolume_1.0.0_iphoneos-arm64.deb
+Size: 11446
+MD5sum: 69a5eef021d77663f676a91b6c404c7c
+SHA1: 742d869247b231f4766404ae4aa7c4e58ecd56cc
+SHA256: 2b8407ef7fe20a89a81f127e4bf41287caf0c4c6d37e102296b7da3ed40b0f45
+Section: Tweaks
+Description: מחליף את חלון הווליום של iOS בגלולה מעוצבת למעלה, עם צבע מדורג, אחוזים ואנימציה רכה.
+Author: king400
+Depiction: https://orlikking400.github.io/repo/depictions/kingvolume.html
+Icon: https://orlikking400.github.io/repo/icons/kingvolume.png
+Name: KingVolume - ווליום יפה
+
