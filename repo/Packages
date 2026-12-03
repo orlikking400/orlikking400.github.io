@@ -1,14 +1,14 @@
 Package: com.king400.kingrefresh
-Version: 1.0.0
+Version: 1.0.1
 Architecture: iphoneos-arm64
 Maintainer: king400
-Installed-Size: 180
+Installed-Size: 208
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
-Filename: debs/com.king400.kingrefresh_1.0.0_iphoneos-arm64.deb
-Size: 12016
-MD5sum: 5b9cef3639c81f002aa9dae4bd989097
-SHA1: 8787539802ebd399e5bf3fe68689d142261ba622
-SHA256: 56b9db311628ec36c7c847af638c28304b6db8e8a767af9cb206e354b9b4a4e4
+Filename: debs/com.king400.kingrefresh_1.0.1_iphoneos-arm64.deb
+Size: 14196
+MD5sum: 235a3e8cd2517fb7620d44d524a40e71
+SHA1: c61cf64fe4b11ea927f79bb45a50f32d3ca50a7d
+SHA256: b7134160505251965a2a35da330258d33134fb41bce00d84600a9c11d2efe667
 Section: Tweaks
 Description: מעיר את WhatsApp ברקע כל כמה דקות כשלא פתחת אותו, כדי שהצ'אטים יהיו מעודכנים ברגע שנכנסים.
 Author: king400
@@ -17,16 +17,16 @@ Icon: https://orlikking400.github.io/repo/icons/kingrefresh.png
 Name: KingRefresh - רענון וואטסאפ ברקע
 
 Package: com.king400.kingtones
-Version: 1.0.0
+Version: 1.0.1
 Architecture: iphoneos-arm64
 Maintainer: king400
-Installed-Size: 108
+Installed-Size: 140
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
-Filename: debs/com.king400.kingtones_1.0.0_iphoneos-arm64.deb
-Size: 11234
-MD5sum: f6740bb6c1cdce8b2467a36475be5f05
-SHA1: 50d242d86af937895e50f39729525fc44ee0bc7a
-SHA256: 45a1fb6c6d501883ab3bd12fede86c75aad08c953e1a9eb39359ee31d14ae0d4
+Filename: debs/com.king400.kingtones_1.0.1_iphoneos-arm64.deb
+Size: 14624
+MD5sum: 6f48e222b40a6e1796882fdc639f6fc0
+SHA1: 717bf8b37c631b72702a5809d576975151210a92
+SHA256: c1570933ef2a7e15df6553a080008fe732320036b71aa5aae80631085b89db8b
 Section: Tweaks
 Description: מתקן את Custom Tones של Watusi כך שלכל איש קשר וקבוצה יתנגן הצלצול שבחרת להם, גם כשהאפליקציה סגורה.
 Author: king400
