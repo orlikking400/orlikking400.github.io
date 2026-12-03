@@ -1,16 +1,16 @@
 Origin: king400
 Label: king400
 Suite: stable
-Version: 1.4
+Version: 1.5
 Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64
 Components: main
 Description: הטוויקים של king400 לאייפון
 MD5Sum:
- c8803676580dfaae1251e6266bcb1e89 4056 Packages
- 0c9dff9d659247d2860b105aee49b0e2 1384 Packages.bz2
- 7cb7e3b6b28835c6db148bea05395ef3 1263 Packages.gz
+ bbe6bf33dad1c2215c852e91d261ecdd 4935 Packages
+ 376a0cbfa9e0da2a62bf6456b8d75a06 1605 Packages.bz2
+ a399fd47b072e0601673f6d1c5648745 1489 Packages.gz
 SHA256:
- b66737b99986b075f31d739b760431ecce99d30a949f4a752c9928c7126b3e64 4056 Packages
- 63881d47b202bc777494592ef234aa227b1fa77c2ad884178958ef03fe1484dc 1384 Packages.bz2
- 36ace9a125760de470da192c735dec788715ba2ca58ea34b82454777aef6c7f7 1263 Packages.gz
+ e56336a107e0292d608edd1c6d761da70316df8d5b282825437cef34044ac447 4935 Packages
+ 189ddbcba9a72ea708d0c68c1192ed55cc5e2f6cadc279659b97fe65ca4372d3 1605 Packages.bz2
+ 96acb35b8e38ed40ae374a538c9a3a1563cb5f270eac49ac0d52f4413b71e7ae 1489 Packages.gz

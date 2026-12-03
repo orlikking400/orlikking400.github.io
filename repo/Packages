@@ -88,3 +88,21 @@ Depiction: https://orlikking400.github.io/repo/depictions/kingvolume.html
 Icon: https://orlikking400.github.io/repo/icons/kingvolume.png
 Name: KingVolume - ווליום יפה
 
+Package: com.king400.kingvolume
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Maintainer: king400
+Installed-Size: 220
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: debs/com.king400.kingvolume_1.1.0_iphoneos-arm64.deb
+Size: 19108
+MD5sum: bbdf098dc6dadc0ad7981cd01e473c14
+SHA1: 61fcf9056d47be7b8e2edcfd90e375a0e53025c1
+SHA256: f05a496e438a09610094172f5a8f64b6cf1680f775fa50d4dd0a0ac98b8d5b66
+Section: Tweaks
+Description: חלון ווליום מעוצב: כוס זכוכית שקופה בצד המסך שמתמלאת כמו בירה, עם גלים, בועות, קצף ו-16 שלבים כמו באנדרואיד. או גלולה קטנה למעלה.
+Author: king400
+Depiction: https://orlikking400.github.io/repo/depictions/kingvolume.html
+Icon: https://orlikking400.github.io/repo/icons/kingvolume.png
+Name: KingVolume - ווליום יפה
+
