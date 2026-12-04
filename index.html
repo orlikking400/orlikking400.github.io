@@ -549,7 +549,7 @@ const PROJECTS = [
 ];
 
 const STR = {
-  nav_projects:{en:'Projects',he:'פרויקטים'}, nav_all:{en:'All apps',he:'כל האפליקציות'}, nav_stack:{en:'Stack',he:'טכנולוגיות'},
+  nav_projects:{en:'Projects',he:'פרויקטים'}, nav_all:{en:'All apps',he:'כל האפליקציות'}, nav_stack:{en:'Stack',he:'טכנולוגיות'}, nav_guides:{en:'Guides',he:'מדריכים'}, gdTitle:{en:'Guides',he:'מדריכים'}, gdLead:{en:'Step-by-step PDF guides in Hebrew, with screenshots and marked buttons.',he:'מדריכים בעברית, צעד אחר צעד, עם תמונות וסימונים. אפשר לצפות או להוריד כ-PDF.'}, gdView:{en:'View',he:'צפייה'}, gdDl:{en:'Download PDF',he:'הורדת PDF'},
   search:{en:'Search',he:'חיפוש'},
   status:{en:'4 apps + 43 tools · Windows & Android · Hebrew first',he:'4 אפליקציות ו-43 כלים · Windows ואנדרואיד · עברית קודם'},
   bio:{en:'king400 builds small, focused apps in Hebrew, right-to-left from the first pixel: subtitles, dubbing, music and passwords. They run offline, keep your files on your device, and ship with real tests.',he:'king400 בונה אפליקציות קטנות וממוקדות בעברית, מימין לשמאל מהפיקסל הראשון: כתוביות, דיבוב, מוזיקה וסיסמאות. הן עובדות בלי אינטרנט, הקבצים נשארים אצלך, וכל אחת מגיעה עם בדיקות אמיתיות.'},
@@ -625,7 +625,7 @@ function header() {
   return `<header id="hdr"><div class="wrap hbar">
     <a href="#top" class="logo" aria-label="king400"><i>K</i><span>king400</span></a>
     <nav class="main" aria-label="main">
-      <a href="#apps">${s('nav_projects')}</a><a href="#all">${s('nav_all')}</a><a href="#stack">${s('nav_stack')}</a>
+      <a href="#apps">${s('nav_projects')}</a><a href="#all">${s('nav_all')}</a><a href="#guides">${s('nav_guides')}</a><a href="#stack">${s('nav_stack')}</a>
     </nav>
     <div class="hact">
       <button class="ibtn" data-act="pal" aria-label="${s('search')}">${SVG.search}<span class="hide-sm">${s('search')}</span><span class="kbd hide-sm">Ctrl K</span></button>
@@ -795,6 +795,23 @@ function openTool(id){
     <div style="margin-top:24px;display:flex;flex-wrap:wrap;gap:10px">${dl}${src}</div>${warn}${(x.k==='py'||x.k==='ps')?`<p class="muted" style="margin-top:12px;font-size:13.5px">${lang==='he'?'מחלצים את ה-ZIP ומריצים פעם אחת את <b>התקנה ראשונה.bat</b>. היא מתקינה את מה שהכלי צריך.':'Unzip and run <b>התקנה ראשונה.bat</b> once. It installs what the tool needs.'}</p>`:''}</div></div>`;
   m.showModal();
 }
+const GUIDES = [
+  {id:'windows-thumbnails', t:{he:'תצוגת תמונות ממוזערות בתיקיות',en:'Large thumbnails in folders'}, d:{he:'איך לגרום לתיקיות של תמונות וסרטים להיפתח תמיד עם תצוגה מקדימה גדולה ב-Windows 11.',en:'Make photo and video folders always open with large previews in Windows 11.'}, cat:'Windows 11', pages:4},
+  {id:'ms-store-library', t:{he:'כל האפליקציות שהורדתי וקניתי ב-Microsoft Store',en:'Your Microsoft Store library'}, d:{he:'איפה נמצאת הספרייה, איך מתקינים מחדש אפליקציות ישנות ואיפה רואים היסטוריית רכישות.',en:'Find the Library, reinstall old apps and see your purchase history.'}, cat:'Windows 11', pages:3},
+];
+function guides() {
+  return `<section class="bt-line" id="guides" style="padding-block:96px"><div class="wrap">
+    <h2 class="h2 tune rv">${s('gdTitle')}</h2><p class="lead rv">${s('gdLead')}</p>
+    <ul class="cards">${GUIDES.map(g=>`<li class="rv in"><article class="card tile">
+      <a class="media" href="guides/${g.id}.pdf" target="_blank" rel="noopener" style="display:block;aspect-ratio:16/11"><img src="guides/${g.id}.jpg" alt="${esc(t(g.t))}" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:top"></a>
+      <div class="cbody"><div class="ctop"><h3>${esc(t(g.t))}</h3></div><div class="cplat" style="margin-top:6px"><span class="chip">📘 ${g.cat}</span><span class="chip">PDF · ${g.pages} ${lang==='he'?'עמודים':'pages'}</span></div>
+        <p>${esc(t(g.d))}</p>
+        <div style="margin-top:auto;padding-top:14px;display:flex;gap:8px;flex-wrap:wrap">
+          <a class="btn pri" style="padding:8px 14px;font-size:14px" href="guides/${g.id}.pdf" target="_blank" rel="noopener">${s('gdView')}</a>
+          <a class="btn sec tile" style="padding:8px 14px;font-size:14px" href="guides/${g.id}.pdf" download>${SVG.dl}${s('gdDl')}</a></div>
+      </div></article></li>`).join('')}</ul>
+  </div></section>`;
+}
 function stack() {
   return `<section class="stk bt-line" id="stack"><div class="wrap">
     <h2 class="h2 tune rv">${s('stTitle')}</h2><p class="lead rv">${s('stLead')}</p>
@@ -813,7 +830,7 @@ function render() {
   const fl = PROJECTS.map(flagship).join('');
   document.getElementById('app').innerHTML = header() + '<main>' + hero() +
     `<section class="bt-line" id="apps" style="position:relative"><div class="wrap" style="padding-top:96px"><h2 class="h2 tune rv">${s('fsTitle')}</h2><p class="lead rv">${s('fsLead')}</p></div>` +
-    intro() + fl + '</section>' + explorer() + stack() + '</main>' + footer();
+    intro() + fl + '</section>' + explorer() + guides() + stack() + '</main>' + footer();
   observe(); pinInit();
 }
 
