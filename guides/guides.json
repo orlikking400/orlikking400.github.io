@@ -1,0 +1,77 @@
+[
+ {
+  "id": "ms-store-library",
+  "src": "מדריך ספריית Microsoft Store.pdf",
+  "t": {
+   "he": "כל האפליקציות שהורדתי וקניתי ב-Microsoft Store",
+   "en": "Your Microsoft Store library"
+  },
+  "d": {
+   "he": "איפה נמצאת הספרייה, איך מתקינים מחדש אפליקציות ישנות ואיפה רואים היסטוריית רכישות.",
+   "en": "Find the Library, reinstall old apps and see your purchase history."
+  },
+  "cat": "Windows 11",
+  "pages": 3,
+  "updated": 1796427601
+ },
+ {
+  "id": "windows-thumbnails",
+  "src": "מדריך תצוגת תמונות ממוזערות.pdf",
+  "t": {
+   "he": "תצוגת תמונות ממוזערות בתיקיות",
+   "en": "Large thumbnails in folders"
+  },
+  "d": {
+   "he": "איך לגרום לתיקיות של תמונות וסרטים להיפתח תמיד עם תצוגה מקדימה גדולה ב-Windows 11.",
+   "en": "Make photo and video folders always open with large previews in Windows 11."
+  },
+  "cat": "Windows 11",
+  "pages": 4,
+  "updated": 1796426461
+ },
+ {
+  "id": "call-recorder-shizuku",
+  "src": "מדריך_מקליט_שיחות.pdf",
+  "t": {
+   "he": "מקליט שיחות: ShizuCallRecorder + Shizuku",
+   "en": "Call recorder: ShizuCallRecorder + Shizuku"
+  },
+  "d": {
+   "he": "התקנה והגדרה חד-פעמית, כדי שהמקליט ימשיך לעבוד גם אחרי הפעלה מחדש של הטלפון.",
+   "en": "One-time setup so the call recorder keeps working after the phone restarts."
+  },
+  "cat": "Android",
+  "pages": 5,
+  "updated": 1796106227
+ },
+ {
+  "id": "lightshot-hotkey",
+  "src": "מדריך-Lightshot.pdf",
+  "t": {
+   "he": "Lightshot שתמיד עובד עם המקש",
+   "en": "Lightshot that always works with the hotkey"
+  },
+  "d": {
+   "he": "איך לגרום ל-Lightshot להיפתח במקש PgUp תמיד, גם מעל תוכנות שרצות כמנהל.",
+   "en": "Make Lightshot open with PgUp every time, even over apps running as admin."
+  },
+  "cat": "Windows 11",
+  "pages": 9,
+  "updated": 1795821206
+ },
+ {
+  "id": "vidcoder-4k-atmos-hebdub",
+  "src": "מדריך VidCoder - 4K Atmos HebDub.pdf",
+  "t": {
+   "he": "VidCoder: סרט 4K עם Atmos וקובץ HebDub",
+   "en": "VidCoder: 4K movie with Atmos and HebDub"
+  },
+  "d": {
+   "he": "הגדרות קבועות לקידוד סרטים מדובבים: אודיו באיכות מקורית, ערוץ גיבוי ושם קובץ אוטומטי.",
+   "en": "Fixed settings for dubbed movies: original-quality audio, a backup track and automatic file names."
+  },
+  "cat": "Windows 11",
+  "pages": 5,
+  "updated": 1795562941
+ }
+]
