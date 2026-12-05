@@ -73,5 +73,65 @@
   "cat": "Windows 11",
   "pages": 5,
   "updated": 1795562941
+ },
+ {
+  "id": "torrent-rar-cleaner",
+  "src": "מדריך Torrent & RAR Cleaner.pdf",
+  "t": {
+   "he": "ניקוי טורנטים ו-RAR",
+   "en": "Torrent & RAR Cleaner"
+  },
+  "d": {
+   "he": "מסירים טורנטים שהסתיימו מ-qBittorrent ומוחקים קובצי RAR שכבר חולצו.",
+   "en": "Remove finished torrents from qBittorrent and delete RAR files that were already extracted."
+  },
+  "cat": "Windows 11",
+  "pages": 4,
+  "updated": 1796429419
+ },
+ {
+  "id": "ringtone-maker",
+  "src": "מדריך יוצר צלילים.pdf",
+  "t": {
+   "he": "יוצר צלילים להתראות",
+   "en": "Ringtone maker"
+  },
+  "d": {
+   "he": "הופכים קטע מיוטיוב, כמו משפט מסרט או שנייה משיר, לצליל התראה בוואטסאפ.",
+   "en": "Turn a YouTube clip into a WhatsApp notification sound."
+  },
+  "cat": "Windows 11",
+  "pages": 2,
+  "updated": 1796429418
+ },
+ {
+  "id": "cd-identify",
+  "src": "מדריך זיהוי דיסקים.pdf",
+  "t": {
+   "he": "זיהוי דיסקים ושמות שירים",
+   "en": "CD identification"
+  },
+  "d": {
+   "he": "מכניסים דיסק לצורב ומקבלים את שמות השירים, עם עדיפות לעברית, ונותנים שמות לשירים שהועתקו.",
+   "en": "Insert a CD and get the track names, Hebrew first, then name the ripped files."
+  },
+  "cat": "Windows 11",
+  "pages": 3,
+  "updated": 1796429417
+ },
+ {
+  "id": "guides-sync",
+  "src": "מדריך עדכון מדריכים לאתר.pdf",
+  "t": {
+   "he": "עדכון מדריכים לאתר",
+   "en": "Guides to website sync"
+  },
+  "d": {
+   "he": "כל PDF שמכניסים לתיקיית 'מדריכים' בשולחן העבודה עולה לבד לאתר.",
+   "en": "Every PDF in the Desktop 'guides' folder goes up to the website by itself."
+  },
+  "cat": "Windows 11",
+  "pages": 3,
+  "updated": 1796429416
  }
 ]
