@@ -148,5 +148,20 @@
   "cat": "Windows 11",
   "pages": 9,
   "updated": 1796435200
+ },
+ {
+  "id": "feeder-export",
+  "src": "מדריך גיבוי פידים מ-Feeder.pdf",
+  "t": {
+   "he": "גיבוי פידים מ-Feeder והעברה ל-FreshRSS",
+   "en": "Back up Feeder feeds and move them to FreshRSS"
+  },
+  "d": {
+   "he": "מייצאים את כל הפידים לקובץ OPML אחד ושומרים גיבוי. אחר כך טוענים אותם ל-FreshRSS על ה-NAS.",
+   "en": "Export all feeds to one OPML file, keep a backup, then load them into FreshRSS on the NAS."
+  },
+  "cat": "NAS",
+  "pages": 2,
+  "updated": 1796492245
  }
 ]
