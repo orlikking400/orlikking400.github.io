@@ -133,5 +133,20 @@
   "cat": "Windows 11",
   "pages": 3,
   "updated": 1796429416
+ },
+ {
+  "id": "vocal-remover",
+  "src": "מדריך מסיר קולות.pdf",
+  "t": {
+   "he": "מסיר קולות: שירה, מנגינה וכלים",
+   "en": "Vocal Remover: vocals, music and stems"
+  },
+  "d": {
+   "he": "הפרדת שירה ומנגינה, פיצול לכלים, סולם וקצב, BPM, חיתוך וחיבור. במחשב (GPU) ובאפליקציה לטלפון.",
+   "en": "Split vocals and music, separate stems, pitch and tempo, BPM, cut and join. On PC (GPU) and in the phone app."
+  },
+  "cat": "Windows 11",
+  "pages": 9,
+  "updated": 1796435200
  }
 ]
