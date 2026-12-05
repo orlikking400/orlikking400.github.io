@@ -193,5 +193,20 @@
   "cat": "Android",
   "pages": 5,
   "updated": 1796504918
+ },
+ {
+  "id": "photo-combine",
+  "src": "מדריך תמונה משותפת עם חברים.pdf",
+  "t": {
+   "he": "תמונה משותפת עם חברים",
+   "en": "Combine friends into one photo"
+  },
+  "d": {
+   "he": "חותכים אנשים ב-Paint, מחברים ב-Canva, ומוסיפים טקסט בעברית, סמיילים ואימוג'ים. בחינם.",
+   "en": "Cut people out in Paint, combine them in Canva, add Hebrew text, stickers and emojis. Free."
+  },
+  "cat": "Windows 11",
+  "pages": 4,
+  "updated": 1796508518
  }
 ]
