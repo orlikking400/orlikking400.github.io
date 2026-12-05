@@ -163,5 +163,35 @@
   "cat": "NAS",
   "pages": 2,
   "updated": 1796492245
+ },
+ {
+  "id": "close-all",
+  "src": "מדריך סגירת כל התוכנות.pdf",
+  "t": {
+   "he": "סגירת כל התוכנות בלחיצה",
+   "en": "Close all programs in one click"
+  },
+  "d": {
+   "he": "איך סוגרים את כל התוכנות בלחיצה או ב-Ctrl+Alt+Q, ואיך שומרים תוכנות שלא ייסגרו.",
+   "en": "How to close all programs with one click or Ctrl+Alt+Q, and keep the ones you want."
+  },
+  "cat": "Windows 11",
+  "pages": 3,
+  "updated": 1796504918
+ },
+ {
+  "id": "pixel-root",
+  "src": "מדריך root לפיקסל.pdf",
+  "t": {
+   "he": "root לפיקסל עם Magisk",
+   "en": "Root a Pixel with Magisk"
+  },
+  "d": {
+   "he": "מדריך מצולם: הכנת הטלפון, האשף במחשב, הלחיצה ב-Magisk, root אחרי עדכון ופתרון בעיות.",
+   "en": "Illustrated: phone prep, the PC wizard, patching in Magisk, re-root after updates and troubleshooting."
+  },
+  "cat": "Android",
+  "pages": 5,
+  "updated": 1796504918
  }
 ]
