@@ -1,5 +1,21 @@
 [
  {
+  "id": "heb-sub-check",
+  "src": "מדריך בודק כתוביות בעברית.pdf",
+  "t": {
+   "he": "בודק כתוביות בעברית (תוסף ל-Edge)",
+   "en": "Hebrew subtitle checker (Edge extension)"
+  },
+  "d": {
+   "he": "בעמוד של טורנט רואים מיד אם יש כתוביות בעברית בוויזדום, בכתובית וב-OpenSubtitles, ואיזו גרסה מתאימה. לפני שמורידים.",
+   "en": "On any torrent page, see right away whether Wizdom, Ktuvit and OpenSubtitles have Hebrew subtitles, and which release matches. Before you download."
+  },
+  "file": "downloads/heb-sub-check.zip",
+  "cat": "Windows 11",
+  "pages": 3,
+  "updated": 1796606396
+ },
+ {
   "id": "downloads-cleaner",
   "src": "מדריך ניקוי טורנטים ו-NZB.pdf",
   "t": {
