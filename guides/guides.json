@@ -1,5 +1,25 @@
 [
  {
+  "id": "downloads-cleaner",
+  "src": "מדריך ניקוי טורנטים ו-NZB.pdf",
+  "t": {
+   "he": "ניקוי טורנטים ו-NZB מתיקיית ההורדות",
+   "en": "Clean .torrent and .nzb files from Downloads"
+  },
+  "d": {
+   "he": "סקריפט שמוצא את כל קובצי הטורנט וה-NZB שהצטברו בתיקיית ההורדות ומעביר אותם לסל המחזור, אחרי אישור.",
+   "en": "A script that finds every .torrent and .nzb file piled up in Downloads and moves them to the Recycle Bin after you confirm."
+  },
+  "warn": {
+   "he": "מוחק את כל קובצי ה-torrent וה-nzb בתיקיית ההורדות, גם כאלה שעוד לא הוספת לתוכנת ההורדות. הם עוברים לסל המחזור ואפשר לשחזר.",
+   "en": "Removes every .torrent and .nzb file in Downloads, including ones you haven't added yet. They go to the Recycle Bin and can be restored."
+  },
+  "file": "downloads/downloads-cleaner.zip",
+  "cat": "Windows 11",
+  "pages": 3,
+  "updated": 1796605453
+ },
+ {
   "id": "ms-store-library",
   "src": "מדריך ספריית Microsoft Store.pdf",
   "t": {

@@ -549,7 +549,7 @@ const PROJECTS = [
 ];
 
 const STR = {
-  nav_projects:{en:'Projects',he:'פרויקטים'}, nav_all:{en:'All apps',he:'כל האפליקציות'}, nav_stack:{en:'Stack',he:'טכנולוגיות'}, nav_guides:{en:'Guides',he:'מדריכים'}, gdTitle:{en:'Guides',he:'מדריכים'}, gdLead:{en:'Step-by-step PDF guides in Hebrew, with screenshots and marked buttons.',he:'מדריכים בעברית, צעד אחר צעד, עם תמונות וסימונים. אפשר לצפות או להוריד כ-PDF.'}, gdView:{en:'View',he:'צפייה'}, gdDl:{en:'Download PDF',he:'הורדת PDF'},
+  nav_projects:{en:'Projects',he:'פרויקטים'}, nav_all:{en:'All apps',he:'כל האפליקציות'}, nav_stack:{en:'Stack',he:'טכנולוגיות'}, nav_guides:{en:'Guides',he:'מדריכים'}, gdTitle:{en:'Guides',he:'מדריכים'}, gdLead:{en:'Step-by-step PDF guides in Hebrew, with screenshots and marked buttons.',he:'מדריכים בעברית, צעד אחר צעד, עם תמונות וסימונים. אפשר לצפות או להוריד כ-PDF.'}, gdView:{en:'View',he:'צפייה'}, gdDl:{en:'Download PDF',he:'הורדת PDF'}, gdTool:{en:'Download tool',he:'הורדת הכלי'},
   search:{en:'Search',he:'חיפוש'},
   status:{en:'4 apps + 43 tools · Windows & Android · Hebrew first',he:'4 אפליקציות ו-43 כלים · Windows ואנדרואיד · עברית קודם'},
   bio:{en:'king400 builds small, focused apps in Hebrew, right-to-left from the first pixel: subtitles, dubbing, music and passwords. They run offline, keep your files on your device, and ship with real tests.',he:'king400 בונה אפליקציות קטנות וממוקדות בעברית, מימין לשמאל מהפיקסל הראשון: כתוביות, דיבוב, מוזיקה וסיסמאות. הן עובדות בלי אינטרנט, הקבצים נשארים אצלך, וכל אחת מגיעה עם בדיקות אמיתיות.'},
@@ -810,7 +810,8 @@ function guides() {
         <p>${esc(t(g.d))}</p>
         <div style="margin-top:auto;padding-top:14px;display:flex;gap:8px;flex-wrap:wrap">
           <a class="btn pri" style="padding:8px 14px;font-size:14px" href="guides/${g.id}.pdf" target="_blank" rel="noopener">${s('gdView')}</a>
-          <a class="btn sec tile" style="padding:8px 14px;font-size:14px" href="guides/${g.id}.pdf" download>${SVG.dl}${s('gdDl')}</a></div>
+          <a class="btn sec tile" style="padding:8px 14px;font-size:14px" href="guides/${g.id}.pdf" download>${SVG.dl}${s('gdDl')}</a>${g.file?`<a class="btn sec tile" style="padding:8px 14px;font-size:14px" href="${g.file}" download>${SVG.dl}${s('gdTool')}</a>`:''}</div>
+          ${g.warn?`<p class="muted" style="margin-top:10px;font-size:13px">⚠ ${esc(t(g.warn))}</p>`:''}
       </div></article></li>`).join('')}</ul>
   </div></section>`;
 }
