@@ -1,5 +1,20 @@
 [
  {
+  "id": "shizuku-start",
+  "src": "מדריך הפעלת Shizuku.pdf",
+  "t": {
+   "he": "הפעלת Shizuku מהמחשב",
+   "en": "Start Shizuku from the PC"
+  },
+  "d": {
+   "he": "אחרי הפעלה מחדש של הטלפון: חיבור בכבל, אישור בטלפון, לחיצה על הקיצור, פתרון בעיות וחלופה אלחוטית.",
+   "en": "After a phone restart: plug in, approve on the phone, click the shortcut, troubleshooting and a wireless option."
+  },
+  "cat": "Android",
+  "pages": 5,
+  "updated": 1796706522
+ },
+ {
   "id": "heb-sub-check",
   "src": "מדריך בודק כתוביות בעברית.pdf",
   "t": {
