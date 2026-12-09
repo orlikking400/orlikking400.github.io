@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>מה עם הסדרה?</title>
+<meta name="description" content="מקלידים שם של סדרה בעברית או באנגלית ומקבלים: כמה עונות יש, האם היא משודרת עכשיו, האם תהיה עונה חדשה וכמה פרקים בעונה הנוכחית.">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#0e1117">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: מדריך טלוויזיה של עיתון ערב - ישיר, ברור, תשובה גדולה
+   IDEA: כרטיס שידור: מסך עם נורית "באוויר"
+   PICTURE: הפוסטר של הסדרה + ארבע תשובות גדולות
+   COLOUR/TYPE: לילה כחול-שחור, אדום "ON AIR", Heebo
+   LAYOUT: חיפוש למעלה, פוסטר + תשובות, רשימת עונות מתחת */
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ec,#0e1117);--card:light-dark(#fff,#171b24);--ink:light-dark(#14161c,#eef0f4);--mut:light-dark(#6a6f7c,#9aa1b0);--line:light-dark(#e2ddd4,#262b37);--red:#e0322b;--grn:#1f9d55;--amb:#d98a00}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Heebo,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:980px;margin:0 auto;padding:clamp(20px,4vw,48px) max(4vw,16px)}
+</style>
+</head>
+<body>
+<style>
+header h1{font-size:clamp(30px,5vw,46px);line-height:1.05;margin:0 0 6px;font-weight:800;display:flex;align-items:center;gap:12px}
+.onair{font-size:13px;font-weight:800;letter-spacing:.5px;color:#fff;background:var(--red);border-radius:6px;padding:3px 9px;direction:ltr}
+header p{margin:0 0 20px;color:var(--mut)}
+form{display:flex;gap:8px}
+form input{flex:1;font:inherit;font-size:18px;padding:13px 16px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
+form input:focus{outline:none;border-color:var(--red)}
+form button{font:inherit;font-weight:800;font-size:17px;border:0;border-radius:12px;padding:0 22px;background:var(--red);color:#fff;cursor:pointer;min-height:50px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chips button{font:inherit;font-size:14px;border:1px solid var(--line);background:transparent;color:var(--mut);border-radius:20px;padding:5px 12px;cursor:pointer}
+.chips button:hover{color:var(--ink);border-color:var(--ink)}
+</style>
+<div class="wrap">
+<header>
+  <h1>מה עם הסדרה? <span class="onair">ON AIR</span></h1>
+  <p>מקלידים שם של סדרה, בעברית או באנגלית, ומקבלים תשובה: כמה עונות, האם משודרת, האם תהיה עונה חדשה וכמה פרקים בעונה.</p>
+</header>
+<form id="f" autocomplete="off">
+  <input id="q" placeholder="למשל: שטיסל · The Bear · הבית של הדרקון" aria-label="שם הסדרה">
+  <button>בדוק</button>
+</form>
+<div class="chips" id="recent"></div>
+
+<style>
+#out{margin-top:26px}
+.msg{padding:28px;text-align:center;color:var(--mut);background:var(--card);border-radius:16px;border:1px solid var(--line)}
+.show{display:grid;grid-template-columns:180px minmax(0,1fr);gap:24px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.show img{width:100%;border-radius:10px;display:block;aspect-ratio:2/3;object-fit:cover;background:var(--line)}
+.show h2{font-size:clamp(26px,4vw,36px);line-height:1.1;margin:0}
+.sub{color:var(--mut);margin:4px 0 16px;font-size:15px}
+.ans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.a{border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.a small{display:block;color:var(--mut);font-size:13px}
+.a b{display:block;font-size:22px;line-height:1.2;margin-top:2px}
+.a span{display:block;font-size:14px;color:var(--mut);margin-top:3px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-inline-end:6px;vertical-align:middle}
+.live .dot{background:var(--red);box-shadow:0 0 0 0 var(--red);animation:pulse 1.6s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px transparent}}
+.yes b{color:var(--grn)}.no b{color:var(--mut)}.maybe b{color:var(--amb)}
+.others{margin-top:14px;font-size:14px;color:var(--mut)}
+.others button{font:inherit;font-size:14px;background:none;border:0;color:var(--ink);text-decoration:underline;cursor:pointer;padding:2px 4px}
+@media(max-width:600px){.show{grid-template-columns:1fr}.show img{max-width:170px}.ans{grid-template-columns:1fr}}
+</style>
+<div id="out"></div>
+
+<style>
+.seas{margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:8px 22px 14px}
+.seas h3{font-size:18px;margin:12px 0 6px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:start;padding:9px 6px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{color:var(--mut);font-weight:600;font-size:13px}
+td.n{font-variant-numeric:tabular-nums}
+tr.cur td{font-weight:700}
+.tag{font-size:12px;border-radius:6px;padding:2px 7px;font-weight:700}
+.t-air{background:var(--red);color:#fff}.t-up{background:var(--amb);color:#fff}.t-done{background:var(--line);color:var(--mut)}
+.scroll{overflow-x:auto}
+footer{margin-top:22px;font-size:13px;color:var(--mut)}
+footer a{color:inherit}
+</style>
+<div id="seasons"></div>
+<footer>הנתונים מ-<a href="https://www.tvmaze.com" target="_blank" rel="noopener">TVmaze</a> ומוויקיפדיה. מתעדכנים לבד, בלי הרשמה.</footer>
+</div>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const TV = 'https://api.tvmaze.com';
+const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; };
+const fmt = s => { if (!s) return ''; const [y,m,d] = s.slice(0,10).split('-'); return `${+d}.${+m}.${y}`; };
+const hasHeb = s => /[֐-׿]/.test(s);
+const getJSON = async url => { const r = await fetch(url); if (r.status === 404) return null; if (!r.ok) throw new Error('net'); return r.json(); };
+
+// ---- שם בעברית -> סדרה ב-TVmaze, דרך ויקיפדיה העברית ו-Wikidata
+async function fromHebrew(q) {
+  const s = await getJSON(`https://he.wikipedia.org/w/api.php?action=query&list=search&srsearch=${encodeURIComponent(q)}&srlimit=6&format=json&origin=*`);
+  const titles = (s?.query?.search || []).map(x => x.title);
+  if (!titles.length) return null;
+  const p = await getJSON(`https://he.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&redirects=1&titles=${encodeURIComponent(titles.join('|'))}&format=json&origin=*`);
+  const pages = Object.values(p?.query?.pages || {});
+  const qid = {}; for (const pg of pages) if (pg.pageprops?.wikibase_item) qid[pg.title] = pg.pageprops.wikibase_item;
+  const ids = titles.map(t => qid[t]).filter(Boolean);
+  if (!ids.length) return null;
+  const w = await getJSON(`https://www.wikidata.org/w/api.php?action=wbgetentities&ids=${ids.join('|')}&props=claims|labels&languages=he|en&format=json&origin=*`);
+  for (const t of titles) {
+    const e = w?.entities?.[qid[t]]; if (!e) continue;
+    const c = e.claims || {};
+    const tvm = c.P8600?.[0]?.mainsnak?.datavalue?.value;            // מזהה TVmaze
+    const imdb = c.P345?.[0]?.mainsnak?.datavalue?.value;            // מזהה IMDb
+    const he = e.labels?.he?.value || t;
+    if (tvm) { const sh = await getJSON(`${TV}/shows/${tvm}`); if (sh) return {show: sh, he}; }
+    if (imdb && imdb.startsWith('tt')) { const sh = await getJSON(`${TV}/lookup/shows?imdb=${imdb}`); if (sh) return {show: sh, he}; }
+    const en = e.labels?.en?.value;
+    if (en && /סדרת|סדרה|טלוויזיה|רשת|ריאליטי/.test(t + ' ' + (s.query.search.find(x=>x.title===t)?.snippet||''))) {
+      const r = await getJSON(`${TV}/search/shows?q=${encodeURIComponent(en)}`); if (r?.length) return {show: r[0].show, he};
+    }
+  }
+  return null;
+}
+
+async function find(q) {
+  let he = null, list = [];
+  if (hasHeb(q)) {
+    const r = await fromHebrew(q);
+    if (r) return {show: r.show, he: r.he, others: []};
+  }
+  list = (await getJSON(`${TV}/search/shows?q=${encodeURIComponent(q)}`)) || [];
+  if (!list.length) return null;
+  return {show: list[0].show, he, others: list.slice(1, 5).map(x => x.show)};
+}
+
+// ---- מנתחים את המצב של הסדרה
+async function analyse(id) {
+  const show = await getJSON(`${TV}/shows/${id}?embed[]=seasons&embed[]=nextepisode&embed[]=previousepisode`);
+  const T = today();
+  const seasons = (show._embedded?.seasons || []).filter(s => s.number > 0);
+  const aired = seasons.filter(s => s.premiereDate && s.premiereDate <= T);
+  const future = seasons.filter(s => !s.premiereDate || s.premiereDate > T);
+  const next = show._embedded?.nextepisode || null;
+  const prev = show._embedded?.previousepisode || null;
+  const last = aired[aired.length - 1] || null;
+  // עונה "משודרת עכשיו": התחילה, ויש פרק הבא בתוכה או שהיא עוד לא הסתיימה
+  let current = null;
+  if (last && (next?.season === last.number || (last.endDate && last.endDate >= T) || (!last.endDate && show.status === 'Running' && prev?.season === last.number && next))) current = last;
+  if (!current && next) current = seasons.find(s => s.number === next.season && s.premiereDate && s.premiereDate <= T) || null;
+  let eps = null;
+  const focus = current || (next && seasons.find(s => s.number === next.season)) || last;
+  if (focus) eps = await getJSON(`${TV}/seasons/${focus.id}/episodes`);
+  return {show, seasons, aired, future, next, prev, last, current, focus, eps: eps || [], T};
+}
+
+function render(d, he, others) {
+  const {show, seasons, aired, future, next, current, focus, eps, T} = d;
+  const st = show.status;
+  // 1. עונות
+  const nAired = aired.length;
+  const seasonsTxt = `${nAired} ${nAired === 1 ? 'עונה' : 'עונות'}`;
+  const seasonsSub = future.length ? `+ ${future.length === 1 ? 'עונה נוספת הוכרזה' : future.length + ' עונות נוספות הוכרזו'}` : '';
+  // 2. משודרת?
+  let air, airCls, airSub = '';
+  if (current) { air = 'כן, משודרת עכשיו'; airCls = 'live'; airSub = `עונה ${current.number}` + (next ? ` · הפרק הבא: ${fmt(next.airdate)}` : ''); }
+  else if (st === 'Ended') { air = 'לא, הסדרה הסתיימה'; airCls = 'no'; airSub = show.ended ? `הפרק האחרון שודר ב-${fmt(show.ended)}` : ''; }
+  else if (next) { air = 'לא כרגע'; airCls = 'maybe'; airSub = `חוזרת ב-${fmt(next.airdate)}`; }
+  else if (st === 'Running') { air = 'לא כרגע (בין עונות)'; airCls = 'maybe'; airSub = d.last?.endDate ? `העונה האחרונה הסתיימה ב-${fmt(d.last.endDate)}` : ''; }
+  else { air = 'לא'; airCls = 'no'; airSub = {'To Be Determined': 'סטטוס לא ידוע', 'In Development': 'בפיתוח'}[st] || ''; }
+  // 3. עונה חדשה?
+  let ns, nsCls, nsSub = '';
+  const upcoming = future[0];
+  if (upcoming) { ns = `כן, עונה ${upcoming.number} אושרה`; nsCls = 'yes'; nsSub = upcoming.premiereDate ? `עולה ב-${fmt(upcoming.premiereDate)}` : 'עוד אין תאריך'; }
+  else if (current) { ns = 'העונה הנוכחית עוד באוויר'; nsCls = 'maybe'; nsSub = st === 'Running' ? 'עונה נוספת עוד לא הוכרזה' : ''; }
+  else if (st === 'Running') { ns = 'עוד לא הוכרז'; nsCls = 'maybe'; nsSub = 'הסדרה לא בוטלה, אבל אין הודעה רשמית על עונה חדשה'; }
+  else if (st === 'Ended') { ns = 'לא, הסדרה הסתיימה'; nsCls = 'no'; }
+  else { ns = 'לא ידוע'; nsCls = 'maybe'; nsSub = 'עדיין לא הוחלט אם תחודש'; }
+  // 4. פרקים בעונה הנוכחית
+  let epTxt = '—', epSub = '';
+  if (focus) {
+    const total = focus.episodeOrder || eps.length || null;
+    const done = eps.filter(e => e.airdate && e.airdate <= T).length;
+    epTxt = total ? `${total} פרקים` : 'עוד לא ידוע';
+    epSub = `עונה ${focus.number}` + (current && total ? ` · שודרו ${done} מתוך ${total}` : (focus.endDate && focus.endDate < T ? ' · הסתיימה' : ''));
+  }
+  const net = show.network?.name || show.webChannel?.name || '';
+  const sched = show.schedule?.days?.length ? ` · ${show.schedule.days.map(x => ({Sunday:'ראשון',Monday:'שני',Tuesday:'שלישי',Wednesday:'רביעי',Thursday:'חמישי',Friday:'שישי',Saturday:'שבת'})[x]).join(', ')}` : '';
+  const img = show.image?.medium ? `<img src="${esc(show.image.medium)}" alt="">` : `<img alt="">`;
+  $('#out').innerHTML = `<div class="show">${img}<div>
+    <h2>${esc(he && he !== show.name ? he : show.name)}</h2>
+    <div class="sub">${he && he !== show.name ? `<span dir="ltr">${esc(show.name)}</span> · ` : ''}${esc(net)}${esc(sched)}${show.premiered ? ' · מ-' + esc(show.premiered.slice(0,4)) : ''}</div>
+    <div class="ans">
+      <div class="a"><small>כמה עונות?</small><b>${esc(seasonsTxt)}</b><span>${esc(seasonsSub)}</span></div>
+      <div class="a ${airCls}"><small>משודרת עכשיו?</small><b>${airCls === 'live' ? '<i class="dot"></i>' : ''}${esc(air)}</b><span>${esc(airSub)}</span></div>
+      <div class="a ${nsCls}"><small>תהיה עונה חדשה?</small><b>${esc(ns)}</b><span>${esc(nsSub)}</span></div>
+      <div class="a"><small>${current ? 'פרקים בעונה הנוכחית' : (focus && (!focus.premiereDate || focus.premiereDate > T) ? 'פרקים בעונה הבאה' : 'פרקים בעונה האחרונה')}</small><b>${esc(epTxt)}</b><span>${esc(epSub)}</span></div>
+    </div>
+    ${others?.length ? `<div class="others">התכוונת לסדרה אחרת? ${others.map(o => `<button data-id="${o.id}">${esc(o.name)}${o.premiered ? ' (' + esc(o.premiered.slice(0,4)) + ')' : ''}</button>`).join('')}</div>` : ''}
+  </div></div>`;
+  const rows = seasons.map(s => {
+    const tag = s === current ? '<span class="tag t-air">באוויר</span>' : (!s.premiereDate || s.premiereDate > T) ? '<span class="tag t-up">בקרוב</span>' : '<span class="tag t-done">שודרה</span>';
+    return `<tr class="${s === current ? 'cur' : ''}"><td>עונה ${s.number}</td><td class="n">${s.episodeOrder ?? '—'}</td><td class="n">${s.premiereDate ? fmt(s.premiereDate) : 'טרם נקבע'}</td><td class="n">${s.endDate ? fmt(s.endDate) : '—'}</td><td>${tag}</td></tr>`;
+  }).join('');
+  $('#seasons').innerHTML = seasons.length ? `<div class="seas"><h3>כל העונות</h3><div class="scroll"><table><thead><tr><th>עונה</th><th>פרקים</th><th>עלתה</th><th>הסתיימה</th><th></th></tr></thead><tbody>${rows}</tbody></table></div></div>` : '';
+}
+
+async function go(q, id) {
+  q = (q || '').trim(); if (!q && !id) return;
+  $('#out').innerHTML = '<div class="msg">מחפש…</div>'; $('#seasons').innerHTML = '';
+  try {
+    let found = id ? {show: {id}, he: null, others: []} : await find(q);
+    if (!found) { $('#out').innerHTML = `<div class="msg">לא מצאתי סדרה בשם "${esc(q)}". נסו את השם באנגלית, או כתיב אחר.</div>`; return; }
+    const d = await analyse(found.show.id);
+    render(d, found.he, found.others);
+    remember(found.he || d.show.name);
+  } catch (e) {
+    $('#out').innerHTML = '<div class="msg">אין חיבור למאגר הסדרות כרגע. בדקו את האינטרנט ונסו שוב.</div>';
+  }
+}
+
+function remember(name) {
+  try {
+    const r = JSON.parse(localStorage.getItem('series-recent') || '[]').filter(x => x !== name);
+    r.unshift(name); localStorage.setItem('series-recent', JSON.stringify(r.slice(0, 8))); showRecent();
+  } catch {}
+}
+function showRecent() {
+  let r = []; try { r = JSON.parse(localStorage.getItem('series-recent') || '[]'); } catch {}
+  $('#recent').innerHTML = r.map(x => `<button type="button">${esc(x)}</button>`).join('');
+}
+$('#f').addEventListener('submit', e => { e.preventDefault(); go($('#q').value); });
+$('#recent').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { $('#q').value = b.textContent; go(b.textContent); } });
+$('#out').addEventListener('click', e => { const b = e.target.closest('button[data-id]'); if (b) go('', +b.dataset.id); });
+showRecent();
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+const u = new URLSearchParams(location.search).get('q'); if (u) { $('#q').value = u; go(u); }
+}
+</script>
+</body>
+</html>
