@@ -259,5 +259,20 @@
   "cat": "Windows 11",
   "pages": 4,
   "updated": 1796508518
+ },
+ {
+  "id": "pppoe-dialer",
+  "src": "מדריך חייגן אינטרנט PPPoE.pdf",
+  "t": {
+   "he": "יצירת חייגן אינטרנט (PPPoE) עם שם משתמש וסיסמה",
+   "en": "Create a PPPoE internet dialer with username and password"
+  },
+  "d": {
+   "he": "Windows 11: הגדרת חיבור פס רחב מהספק שלב אחר שלב, עם סימונים, קיצור דרך בשולחן העבודה ופתרון שגיאות 691/651/678.",
+   "en": "Windows 11: set up an ISP broadband connection step by step, with markings, a desktop shortcut and fixes for errors 691/651/678."
+  },
+  "cat": "Windows 11",
+  "pages": 4,
+  "updated": 1796857798
  }
 ]
