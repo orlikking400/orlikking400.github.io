@@ -289,5 +289,20 @@
   "cat": "Android",
   "pages": 4,
   "updated": 1796858273
+ },
+ {
+  "id": "thunderbird-instant-mail",
+  "src": "מדריך התראה מיידית ב-Thunderbird.pdf",
+  "t": {
+   "he": "התראה מיידית על מייל חדש ב-Thunderbird",
+   "en": "Instant new-mail alerts in Thunderbird"
+  },
+  "d": {
+   "he": "במקום התראה אחרי דקה-שתיים: הגדרות שרת, Get new messages (IDLE), בדיקה כל דקה, 5 חיבורים לשרת והפעלה מחדש. צילומי מסך אמיתיים עם סימונים.",
+   "en": "Instead of a 1-2 minute delay: server settings, IDLE push, 1-minute checks, 5 server connections and a full restart. Real screenshots with markings."
+  },
+  "cat": "Windows 11",
+  "pages": 4,
+  "updated": 1796859660
  }
 ]
