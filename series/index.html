@@ -47,6 +47,23 @@ form button{font:inherit;font-weight:800;font-size:17px;border:0;border-radius:1
   <button>בדוק</button>
 </form>
 <div class="chips" id="recent"></div>
+<details class="key" id="keybox"><summary id="keysum">⚙ סדרות ישראליות: חיבור למאגר TMDB</summary>
+  <p>בלי חיבור, סדרות ישראליות מקבלות רק מידע חלקי מוויקיפדיה. עם מפתח חינמי של TMDB, כל סדרה (גם ישראלית, גם בעברית) מקבלת תשובה מלאה.</p>
+  <ol><li>נרשמים בחינם ב-<a href="https://www.themoviedb.org/signup" target="_blank" rel="noopener">themoviedb.org</a>.</li>
+  <li>נכנסים ל-<a href="https://www.themoviedb.org/settings/api" target="_blank" rel="noopener">הגדרות ← API</a> ומבקשים מפתח (Developer, שימוש אישי).</li>
+  <li>מעתיקים את <b>API Key</b> (או את ה-Read Access Token) ומדביקים כאן:</li></ol>
+  <div class="krow"><input id="tkey" dir="ltr" placeholder="TMDB API Key"><button type="button" id="ksave">שמירה</button><button type="button" id="kdel">מחיקה</button></div>
+  <small>המפתח נשמר רק בדפדפן שלך, במכשיר הזה.</small>
+</details>
+<style>
+.key{margin-top:12px;font-size:14px;color:var(--mut)}
+.key summary{cursor:pointer;padding:4px 0}
+.key ol{margin:6px 0;padding-inline-start:20px}.key a{color:var(--ink)}
+.krow{display:flex;gap:6px;margin:8px 0 4px;flex-wrap:wrap}
+.krow input{flex:1;min-width:220px;font:inherit;font-size:16px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+.krow button{font:inherit;border:1px solid var(--line);border-radius:10px;padding:0 14px;background:var(--card);color:var(--ink);cursor:pointer;min-height:42px}
+.key.on summary{color:var(--grn)}
+</style>
 
 <style>
 #out{margin-top:26px}
@@ -185,7 +202,7 @@ function render(d, he, others) {
   if (upcoming) { ns = `כן, עונה ${upcoming.number} אושרה`; nsCls = 'yes'; nsSub = upcoming.premiereDate ? `עולה ב-${fmt(upcoming.premiereDate)}` : 'עוד אין תאריך'; }
   else if (current) { ns = 'העונה הנוכחית עוד באוויר'; nsCls = 'maybe'; nsSub = st === 'Running' ? 'עונה נוספת עוד לא הוכרזה' : ''; }
   else if (st === 'Running') { ns = 'עוד לא הוכרז'; nsCls = 'maybe'; nsSub = 'הסדרה לא בוטלה, אבל אין הודעה רשמית על עונה חדשה'; }
-  else if (st === 'Ended') { ns = 'לא, הסדרה הסתיימה'; nsCls = 'no'; }
+  else if (st === 'Ended') { ns = show.canceled ? 'לא, הסדרה בוטלה' : 'לא, הסדרה הסתיימה'; nsCls = 'no'; }
   else { ns = 'לא ידוע'; nsCls = 'maybe'; nsSub = 'עדיין לא הוחלט אם תחודש'; }
   // 4. פרקים בעונה הנוכחית
   let epTxt = '—', epSub = '';
@@ -214,6 +231,52 @@ function render(d, he, others) {
     return `<tr class="${s === current ? 'cur' : ''}"><td>עונה ${s.number}</td><td class="n">${s.episodeOrder ?? '—'}</td><td class="n">${s.premiereDate ? fmt(s.premiereDate) : 'טרם נקבע'}</td><td class="n">${s.endDate ? fmt(s.endDate) : '—'}</td><td>${tag}</td></tr>`;
   }).join('');
   $('#seasons').innerHTML = seasons.length ? `<div class="seas"><h3>כל העונות</h3><div class="scroll"><table><thead><tr><th>עונה</th><th>פרקים</th><th>עלתה</th><th>הסתיימה</th><th></th></tr></thead><tbody>${rows}</tbody></table></div></div>` : '';
+}
+
+// ---- TMDB: המאגר הכי טוב לסדרות ישראליות. עובד רק עם מפתח אישי של המשתמש.
+const TM = 'https://api.themoviedb.org/3';
+const tkey = () => { try { return localStorage.getItem('tmdb-key') || ''; } catch { return ''; } };
+async function tm(path, params = {}) {
+  const k = tkey(); const u = new URL(TM + path);
+  u.searchParams.set('language', 'he-IL');
+  for (const [a, b] of Object.entries(params)) u.searchParams.set(a, b);
+  const opt = {};
+  if (k.length > 60) opt.headers = {Authorization: 'Bearer ' + k}; else u.searchParams.set('api_key', k);
+  const r = await fetch(u, opt);
+  if (r.status === 401) throw new Error('key');
+  if (r.status === 404) return null;
+  if (!r.ok) throw new Error('net');
+  return r.json();
+}
+async function tmdbFind(q) {
+  const r = await tm('/search/tv', {query: q});
+  const list = (r?.results || []);
+  if (!list.length) return null;
+  // עדיפות לסדרה ישראלית כשמחפשים בעברית
+  if (hasHeb(q)) list.sort((a, b) => ((b.origin_country || []).includes('IL') - (a.origin_country || []).includes('IL')));
+  return {tmdb: list[0].id, others: list.slice(1, 5).map(x => ({id: 'tm' + x.id, name: x.name, premiered: x.first_air_date}))};
+}
+async function tmdbAnalyse(id) {
+  const t = await tm(`/tv/${id}`);
+  const T = today();
+  const all = (t.seasons || []).filter(s => s.season_number > 0);
+  const nx = t.next_episode_to_air, lt = t.last_episode_to_air;
+  const seasons = all.map(s => ({id: s.season_number, number: s.season_number, episodeOrder: s.episode_count || null, premiereDate: s.air_date || null,
+    endDate: lt && lt.season_number === s.season_number && !nx ? lt.air_date : (lt && s.season_number < lt.season_number ? '0000' : null)}));
+  const aired = seasons.filter(s => s.premiereDate && s.premiereDate <= T);
+  const future = seasons.filter(s => !s.premiereDate || s.premiereDate > T);
+  const next = nx ? {season: nx.season_number, airdate: nx.air_date, number: nx.episode_number} : null;
+  const last = aired[aired.length - 1] || null;
+  const current = next && last && next.season === last.number ? last : null;
+  const focus = current || (next && seasons.find(s => s.number === next.season)) || last;
+  let eps = [];
+  if (focus) { const sd = await tm(`/tv/${id}/season/${focus.number}`); eps = (sd?.episodes || []).map(e => ({airdate: e.air_date})); if (eps.length) focus.episodeOrder = focus.episodeOrder || eps.length; const lastAired = eps.filter(e => e.airdate && e.airdate <= T).pop(); if (lastAired && !current) focus.endDate = lastAired.airdate; }
+  for (const s of seasons) if (s.endDate === '0000') s.endDate = null;
+  const st = t.status === 'Ended' || t.status === 'Canceled' ? 'Ended' : t.status === 'Returning Series' ? 'Running' : t.status === 'In Production' || t.status === 'Planned' ? 'In Development' : 'To Be Determined';
+  const show = {id, name: t.original_name || t.name, status: st, premiered: t.first_air_date, ended: st === 'Ended' ? t.last_air_date : null,
+    network: t.networks?.[0] ? {name: t.networks[0].name} : null, schedule: {days: []},
+    image: t.poster_path ? {medium: 'https://image.tmdb.org/t/p/w342' + t.poster_path} : null, canceled: t.status === 'Canceled'};
+  return {d: {show, seasons, aired, future, next, prev: null, last, current, focus, eps, T}, he: t.name};
 }
 
 // ---- סדרה שלא נמצאת ב-TVmaze (נפוץ בסדרות ישראליות): תשובה חלקית מ-Wikidata
@@ -249,6 +312,14 @@ async function go(q, id) {
   q = (q || '').trim(); if (!q && !id) return;
   $('#out').innerHTML = '<div class="msg">מחפש…</div>'; $('#seasons').innerHTML = '';
   try {
+    if (tkey() && (!id || String(id).startsWith('tm'))) {
+      try {
+        const f = id ? {tmdb: String(id).slice(2), others: []} : await tmdbFind(q);
+        if (f) { const r = await tmdbAnalyse(f.tmdb); render(r.d, r.he, f.others); remember(r.he || r.d.show.name); return; }
+      } catch (e) {
+        if (e.message === 'key') { $('#out').innerHTML = '<div class="msg">מפתח ה-TMDB לא תקין. בדקו אותו ב"סדרות ישראליות: חיבור למאגר TMDB" שמתחת לחיפוש.</div>'; return; }
+      }
+    }
     let found = id ? {show: {id}, he: null, others: []} : await find(q);
     if (!found) { $('#out').innerHTML = `<div class="msg">לא מצאתי סדרה בשם "${esc(q)}". נסו את השם באנגלית, או כתיב אחר.</div>`; return; }
     if (found.wiki) { await renderWiki(found.wiki); remember(found.wiki.he); return; }
@@ -272,7 +343,11 @@ function showRecent() {
 }
 $('#f').addEventListener('submit', e => { e.preventDefault(); go($('#q').value); });
 $('#recent').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { $('#q').value = b.textContent; go(b.textContent); } });
-$('#out').addEventListener('click', e => { const b = e.target.closest('button[data-id]'); if (b) go('', +b.dataset.id); });
+$('#out').addEventListener('click', e => { const b = e.target.closest('button[data-id]'); if (b) go('', /^tm/.test(b.dataset.id) ? b.dataset.id : +b.dataset.id); });
+const keyUI = () => { const k = tkey(); $('#keybox').classList.toggle('on', !!k); $('#keysum').textContent = k ? '✓ מחובר למאגר TMDB (כולל סדרות ישראליות)' : '⚙ סדרות ישראליות: חיבור למאגר TMDB'; $('#tkey').value = k; };
+$('#ksave').addEventListener('click', () => { try { localStorage.setItem('tmdb-key', $('#tkey').value.trim()); } catch {} keyUI(); $('#keybox').open = false; if ($('#q').value) go($('#q').value); });
+$('#kdel').addEventListener('click', () => { try { localStorage.removeItem('tmdb-key'); } catch {} keyUI(); });
+keyUI();
 showRecent();
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 const u = new URLSearchParams(location.search).get('q'); if (u) { $('#q').value = u; go(u); }
