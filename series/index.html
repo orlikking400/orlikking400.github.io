@@ -109,6 +109,10 @@ async function fromHebrew(q) {
   const ids = titles.map(t => qid[t]).filter(Boolean);
   if (!ids.length) return null;
   const w = await getJSON(`https://www.wikidata.org/w/api.php?action=wbgetentities&ids=${ids.join('|')}&props=claims|labels&languages=he|en&format=json&origin=*`);
+  const norm = x => String(x || '').toLowerCase().replace(/\(.*?\)/g, '').replace(/[^a-z0-9\u0590-\u05ff]+/g, '');
+  const isTV = (t, c) => /סדרת|סדרה|טלוויזיה|דרמה|קומדיה|ריאליטי/.test(t + ' ' + (s.query.search.find(x => x.title === t)?.snippet || '')) ||
+    (c.P31 || []).some(x => ['Q5398426', 'Q526877', 'Q581714', 'Q117467246', 'Q15416'].includes(x.mainsnak?.datavalue?.value?.id));
+  let wikiOnly = null;
   for (const t of titles) {
     const e = w?.entities?.[qid[t]]; if (!e) continue;
     const c = e.claims || {};
@@ -117,18 +121,23 @@ async function fromHebrew(q) {
     const he = e.labels?.he?.value || t;
     if (tvm) { const sh = await getJSON(`${TV}/shows/${tvm}`); if (sh) return {show: sh, he}; }
     if (imdb && imdb.startsWith('tt')) { const sh = await getJSON(`${TV}/lookup/shows?imdb=${imdb}`); if (sh) return {show: sh, he}; }
+    if (!isTV(t, c)) continue;
     const en = e.labels?.en?.value;
-    if (en && /סדרת|סדרה|טלוויזיה|רשת|ריאליטי/.test(t + ' ' + (s.query.search.find(x=>x.title===t)?.snippet||''))) {
-      const r = await getJSON(`${TV}/search/shows?q=${encodeURIComponent(en)}`); if (r?.length) return {show: r[0].show, he};
+    if (en) {     // רק התאמה מדויקת של השם - בלי "בערך" (כך מצאנו בטעות את Port במקום ווארט)
+      const r = (await getJSON(`${TV}/search/shows?q=${encodeURIComponent(en)}`)) || [];
+      const hit = r.find(x => norm(x.show.name) === norm(en));
+      if (hit) return {show: hit.show, he};
     }
+    if (!wikiOnly) wikiOnly = {wiki: {title: t, he, c}};
   }
-  return null;
+  return wikiOnly;
 }
 
 async function find(q) {
   let he = null, list = [];
   if (hasHeb(q)) {
     const r = await fromHebrew(q);
+    if (r?.wiki) return r;
     if (r) return {show: r.show, he: r.he, others: []};
   }
   list = (await getJSON(`${TV}/search/shows?q=${encodeURIComponent(q)}`)) || [];
@@ -207,12 +216,42 @@ function render(d, he, others) {
   $('#seasons').innerHTML = seasons.length ? `<div class="seas"><h3>כל העונות</h3><div class="scroll"><table><thead><tr><th>עונה</th><th>פרקים</th><th>עלתה</th><th>הסתיימה</th><th></th></tr></thead><tbody>${rows}</tbody></table></div></div>` : '';
 }
 
+// ---- סדרה שלא נמצאת ב-TVmaze (נפוץ בסדרות ישראליות): תשובה חלקית מ-Wikidata
+async function renderWiki({title, he, c}) {
+  const v = p => c[p]?.[0]?.mainsnak?.datavalue?.value;
+  const num = p => { const x = v(p); return x?.amount ? Math.round(+x.amount) : null; };
+  const date = p => { const x = v(p)?.time; return x ? x.slice(1, 11).replace(/-00/g, '-01') : null; };
+  const seasons = num('P2437'), episodes = num('P1113'), start = date('P580'), end = date('P582');
+  let net = '';
+  const netId = v('P449')?.id;
+  if (netId) { try { const n = await getJSON(`https://www.wikidata.org/w/api.php?action=wbgetentities&ids=${netId}&props=labels&languages=he|en&format=json&origin=*`); net = n.entities[netId].labels.he?.value || n.entities[netId].labels.en?.value || ''; } catch {} }
+  const img = v('P18') ? `<img src="https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(v('P18'))}?width=360" alt="">` : '<img alt="">';
+  const T = today();
+  let air, airCls, airSub = '', ns, nsCls, nsSub = '';
+  if (end && end < T) { air = 'לא, הסדרה הסתיימה'; airCls = 'no'; airSub = `שודרה עד ${fmt(end)}`; ns = 'לפי ויקיפדיה, הסתיימה'; nsCls = 'no'; }
+  else { air = 'אין מידע עדכני'; airCls = 'maybe'; airSub = 'בדקו בערוץ או בוויקיפדיה'; ns = 'אין מידע במאגר'; nsCls = 'maybe'; nsSub = 'הודעות על עונות חדשות של סדרות ישראליות לא תמיד מופיעות'; }
+  const link = `https://he.wikipedia.org/wiki/${encodeURIComponent(title.replace(/ /g, '_'))}`;
+  $('#out').innerHTML = `<div class="show">${img}<div>
+    <h2>${esc(he)}</h2>
+    <div class="sub">${esc(net)}${start ? (net ? ' · ' : '') + 'מ-' + esc(start.slice(0, 4)) : ''}</div>
+    <div class="ans">
+      <div class="a"><small>כמה עונות?</small><b>${seasons ? esc(seasons + (seasons === 1 ? ' עונה' : ' עונות')) : 'לא צוין'}</b><span>${start ? 'עלתה ב-' + esc(fmt(start)) : ''}</span></div>
+      <div class="a ${airCls}"><small>משודרת עכשיו?</small><b>${esc(air)}</b><span>${esc(airSub)}</span></div>
+      <div class="a ${nsCls}"><small>תהיה עונה חדשה?</small><b>${esc(ns)}</b><span>${esc(nsSub)}</span></div>
+      <div class="a"><small>פרקים</small><b>${episodes ? esc(episodes + ' פרקים') : 'לא צוין'}</b><span>${episodes && seasons ? 'בכל העונות יחד' : ''}</span></div>
+    </div>
+    <div class="others">הסדרה לא נמצאת במאגר הסדרות הבינלאומי, אז המידע חלקי ומגיע מוויקיפדיה. <a href="${link}" target="_blank" rel="noopener">לערך המלא בוויקיפדיה</a></div>
+  </div></div>`;
+  $('#seasons').innerHTML = '';
+}
+
 async function go(q, id) {
   q = (q || '').trim(); if (!q && !id) return;
   $('#out').innerHTML = '<div class="msg">מחפש…</div>'; $('#seasons').innerHTML = '';
   try {
     let found = id ? {show: {id}, he: null, others: []} : await find(q);
     if (!found) { $('#out').innerHTML = `<div class="msg">לא מצאתי סדרה בשם "${esc(q)}". נסו את השם באנגלית, או כתיב אחר.</div>`; return; }
+    if (found.wiki) { await renderWiki(found.wiki); remember(found.wiki.he); return; }
     const d = await analyse(found.show.id);
     render(d, found.he, found.others);
     remember(found.he || d.show.name);
