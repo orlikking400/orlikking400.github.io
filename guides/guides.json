@@ -274,5 +274,20 @@
   "cat": "Windows 11",
   "pages": 4,
   "updated": 1796857798
+ },
+ {
+  "id": "android-hotspot",
+  "src": "מדריך נקודה חמה באנדרואיד.pdf",
+  "t": {
+   "he": "הפעלת נקודה חמה בטלפון אנדרואיד",
+   "en": "Turn on a hotspot on an Android phone"
+  },
+  "d": {
+   "he": "שיתוף האינטרנט של הטלפון ב-Wi-Fi או בכבל USB, שלב אחר שלב עם סימונים: הפעלה, שם וסיסמה, כפתור מהיר, חיבור מחשב ופתרון בעיות.",
+   "en": "Share your phone's internet over Wi-Fi or USB, step by step with markings: turning it on, name and password, quick tile, connecting a PC and troubleshooting."
+  },
+  "cat": "Android",
+  "pages": 4,
+  "updated": 1796858273
  }
 ]
