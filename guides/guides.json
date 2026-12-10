@@ -350,5 +350,20 @@
   "cat": "Windows 11",
   "pages": 2,
   "updated": 1796868898
+ },
+ {
+  "id": "defender-disable",
+  "src": "מדריך כיבוי Windows Defender.pdf",
+  "t": {
+   "he": "איך מכבים את Windows Defender",
+   "en": "How to turn off Windows Defender"
+  },
+  "d": {
+   "he": "כיבוי זמני בלחיצה, הגנה מפני חבלה, כיבוי לטווח ארוך ב-Group Policy (Pro), מה עושים ב-Home, החרגת תיקייה במקום כיבוי והדלקה מחדש. עם הסברים ואזהרות.",
+   "en": "Temporary off switch, Tamper Protection, long-term off via Group Policy (Pro), what to do on Home, folder exclusions instead, and turning it back on. With explanations and warnings."
+  },
+  "cat": "Windows 11",
+  "pages": 2,
+  "updated": 1796869556
  }
 ]
