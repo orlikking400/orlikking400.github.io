@@ -335,5 +335,20 @@
   "cat": "Windows 11",
   "pages": 3,
   "updated": 1796866167
+ },
+ {
+  "id": "bat-see-errors",
+  "src": "מדריך קובץ BAT נסגר מיד.pdf",
+  "t": {
+   "he": "קובץ BAT נסגר מיד? כך רואים את השגיאה",
+   "en": "BAT file closes instantly? See the error"
+  },
+  "d": {
+   "he": "מריצים את הקובץ מתוך חלון cmd שלא נסגר: Win+R, גרירה ו-Enter. השגיאה נשארת על המסך. עם דוגמה אמיתית מסומנת וטיפים.",
+   "en": "Run the file from a cmd window that stays open: Win+R, drag and Enter, and the error stays on screen. Real marked example and tips."
+  },
+  "cat": "Windows 11",
+  "pages": 2,
+  "updated": 1796868898
  }
 ]
