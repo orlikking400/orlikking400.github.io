@@ -304,5 +304,36 @@
   "cat": "Windows 11",
   "pages": 4,
   "updated": 1796859660
+ },
+ {
+  "id": "armoury-fan-backup",
+  "src": "מדריך גיבוי עקומת מאווררים Armoury Crate.pdf",
+  "t": {
+   "he": "שמירת עקומת המאווררים של Armoury Crate לפני פירמוט",
+   "en": "Keep your Armoury Crate fan curves across a clean Windows install"
+  },
+  "d": {
+   "he": "המחשב נשאר שקט גם אחרי פירמוט: גיבוי הגדרות Fan Xpert 4 בלחיצה, התקנה ושחזור אוטומטיים, וגיבוי ידני כרשת ביטחון. צילומי מסך עם סימונים.",
+   "en": "Stay quiet after a reinstall: one-click backup of Fan Xpert 4 settings, automatic install and restore, plus a manual profile as a safety net. Screenshots with markings."
+  },
+  "file": "downloads/armoury-fans.zip",
+  "cat": "Windows 11",
+  "pages": 3,
+  "updated": 1796866167
+ },
+ {
+  "id": "rutorrent-edge-autologin",
+  "src": "מדריך כניסה אוטומטית ל-ruTorrent ב-Edge.pdf",
+  "t": {
+   "he": "כניסה אוטומטית ל-ruTorrent ב-Edge",
+   "en": "Automatic ruTorrent login in Edge"
+  },
+  "d": {
+   "he": "בלי להקליד שם משתמש וסיסמה בכל פעם: שמירה במנהל הסיסמאות של Edge, ומה עושים כש-RoboForm חוסם, עם סימנייה שנכנסת לבד. צילומי מסך עם סימונים.",
+   "en": "Stop typing your username and password every time: Edge's password manager, and a self-logging-in bookmark when RoboForm blocks it. Screenshots with markings."
+  },
+  "cat": "Windows 11",
+  "pages": 3,
+  "updated": 1796866167
  }
 ]
