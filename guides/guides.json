@@ -1,5 +1,21 @@
 [
  {
+  "id": "emby-auto-setup",
+  "src": "מדריך הקמה וגיבוי אוטומטיים של אמבי.pdf",
+  "t": {
+   "he": "הקמה, גיבוי ושחזור אוטומטיים של אמבי (Emby)",
+   "en": "Automatic Emby setup, backup and restore"
+  },
+  "d": {
+   "he": "כלי בלחיצה כפולה: יוצר ספריות ומשתמשים עם גישה רק למה שלהם, מגבה הכול לבד כל שעה, ואחרי פירמוט מחזיר הכול, כולל מה שכל אחד כבר ראה. עם תמונות מסומנות.",
+   "en": "A double-click tool: creates libraries and users with access to only their own content, backs everything up every hour, and restores it all after a reinstall, including what each user has watched. Marked illustrations."
+  },
+  "file": "downloads/emby-tool.zip",
+  "cat": "NAS",
+  "pages": 5,
+  "updated": 1797025889
+ },
+ {
   "id": "fc27-hebrew-mod",
   "src": "מדריך התקנת מוד FC 27 בעברית.pdf",
   "t": {
