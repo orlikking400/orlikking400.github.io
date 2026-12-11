@@ -1,1 +1,384 @@
-[{"id": "fc27-hebrew-mod", "src": "מדריך התקנת מוד FC 27 בעברית.pdf", "t": {"he": "התקנת מוד FC 27 בעברית (ליגת העל)", "en": "Installing the FC 27 Hebrew mod (Israeli league)"}, "d": {"he": "עדכון ותיקון המשחק ב-EA App, סגירה מלאה של EA App, התקנת המוד, ומשחק במצב לא מקוון. עם צילומי מסך מסומנים ופתרון לשתי ההודעות שעוצרות את ההתקנה.", "en": "Update and repair the game in EA App, fully close EA App, install the mod, and play offline. Marked screenshots and fixes for the two messages that stop the install."}, "cat": "Windows 11", "pages": 5, "updated": 1796956824}, {"id": "shizuku-start", "src": "מדריך הפעלת Shizuku.pdf", "t": {"he": "הפעלת Shizuku מהמחשב", "en": "Start Shizuku from the PC"}, "d": {"he": "אחרי הפעלה מחדש של הטלפון: חיבור בכבל, אישור בטלפון, לחיצה על הקיצור, פתרון בעיות וחלופה אלחוטית.", "en": "After a phone restart: plug in, approve on the phone, click the shortcut, troubleshooting and a wireless option."}, "cat": "Android", "pages": 5, "updated": 1796706522}, {"id": "heb-sub-check", "src": "מדריך בודק כתוביות בעברית.pdf", "t": {"he": "בודק כתוביות בעברית (תוסף ל-Edge)", "en": "Hebrew subtitle checker (Edge extension)"}, "d": {"he": "בעמוד של טורנט רואים מיד אם יש כתוביות בעברית בוויזדום, בכתובית וב-OpenSubtitles, ואיזו גרסה מתאימה. לפני שמורידים.", "en": "On any torrent page, see right away whether Wizdom, Ktuvit and OpenSubtitles have Hebrew subtitles, and which release matches. Before you download."}, "file": "downloads/heb-sub-check.zip", "cat": "Windows 11", "pages": 3, "updated": 1796606396}, {"id": "downloads-cleaner", "src": "מדריך ניקוי טורנטים ו-NZB.pdf", "t": {"he": "ניקוי טורנטים ו-NZB מתיקיית ההורדות", "en": "Clean .torrent and .nzb files from Downloads"}, "d": {"he": "סקריפט שמוצא את כל קובצי הטורנט וה-NZB שהצטברו בתיקיית ההורדות ומעביר אותם לסל המחזור, אחרי אישור.", "en": "A script that finds every .torrent and .nzb file piled up in Downloads and moves them to the Recycle Bin after you confirm."}, "warn": {"he": "מוחק את כל קובצי ה-torrent וה-nzb בתיקיית ההורדות, גם כאלה שעוד לא הוספת לתוכנת ההורדות. הם עוברים לסל המחזור ואפשר לשחזר.", "en": "Removes every .torrent and .nzb file in Downloads, including ones you haven't added yet. They go to the Recycle Bin and can be restored."}, "file": "downloads/downloads-cleaner.zip", "cat": "Windows 11", "pages": 3, "updated": 1796605453}, {"id": "ms-store-library", "src": "מדריך ספריית Microsoft Store.pdf", "t": {"he": "כל האפליקציות שהורדתי וקניתי ב-Microsoft Store", "en": "Your Microsoft Store library"}, "d": {"he": "איפה נמצאת הספרייה, איך מתקינים מחדש אפליקציות ישנות ואיפה רואים היסטוריית רכישות.", "en": "Find the Library, reinstall old apps and see your purchase history."}, "cat": "Windows 11", "pages": 3, "updated": 1796427601}, {"id": "windows-thumbnails", "src": "מדריך תצוגת תמונות ממוזערות.pdf", "t": {"he": "תצוגת תמונות ממוזערות בתיקיות", "en": "Large thumbnails in folders"}, "d": {"he": "איך לגרום לתיקיות של תמונות וסרטים להיפתח תמיד עם תצוגה מקדימה גדולה ב-Windows 11.", "en": "Make photo and video folders always open with large previews in Windows 11."}, "cat": "Windows 11", "pages": 4, "updated": 1796426461}, {"id": "call-recorder-shizuku", "src": "מדריך_מקליט_שיחות.pdf", "t": {"he": "מקליט שיחות: ShizuCallRecorder + Shizuku", "en": "Call recorder: ShizuCallRecorder + Shizuku"}, "d": {"he": "התקנה והגדרה חד-פעמית, כדי שהמקליט ימשיך לעבוד גם אחרי הפעלה מחדש של הטלפון.", "en": "One-time setup so the call recorder keeps working after the phone restarts."}, "cat": "Android", "pages": 5, "updated": 1796106227}, {"id": "lightshot-hotkey", "src": "מדריך-Lightshot.pdf", "t": {"he": "Lightshot שתמיד עובד עם המקש", "en": "Lightshot that always works with the hotkey"}, "d": {"he": "איך לגרום ל-Lightshot להיפתח במקש PgUp תמיד, גם מעל תוכנות שרצות כמנהל.", "en": "Make Lightshot open with PgUp every time, even over apps running as admin."}, "cat": "Windows 11", "pages": 9, "updated": 1795821206}, {"id": "vidcoder-4k-atmos-hebdub", "src": "מדריך VidCoder - 4K Atmos HebDub.pdf", "t": {"he": "VidCoder: סרט 4K עם Atmos וקובץ HebDub", "en": "VidCoder: 4K movie with Atmos and HebDub"}, "d": {"he": "הגדרות קבועות לקידוד סרטים מדובבים: אודיו באיכות מקורית, ערוץ גיבוי ושם קובץ אוטומטי.", "en": "Fixed settings for dubbed movies: original-quality audio, a backup track and automatic file names."}, "cat": "Windows 11", "pages": 5, "updated": 1795562941}, {"id": "torrent-rar-cleaner", "src": "מדריך Torrent & RAR Cleaner.pdf", "t": {"he": "ניקוי טורנטים ו-RAR", "en": "Torrent & RAR Cleaner"}, "d": {"he": "מסירים טורנטים שהסתיימו מ-qBittorrent ומוחקים קובצי RAR שכבר חולצו.", "en": "Remove finished torrents from qBittorrent and delete RAR files that were already extracted."}, "cat": "Windows 11", "pages": 4, "updated": 1796429419}, {"id": "ringtone-maker", "src": "מדריך יוצר צלילים.pdf", "t": {"he": "יוצר צלילים להתראות", "en": "Ringtone maker"}, "d": {"he": "הופכים קטע מיוטיוב, כמו משפט מסרט או שנייה משיר, לצליל התראה בוואטסאפ.", "en": "Turn a YouTube clip into a WhatsApp notification sound."}, "cat": "Windows 11", "pages": 2, "updated": 1796429418}, {"id": "cd-identify", "src": "מדריך זיהוי דיסקים.pdf", "t": {"he": "זיהוי דיסקים ושמות שירים", "en": "CD identification"}, "d": {"he": "מכניסים דיסק לצורב ומקבלים את שמות השירים, עם עדיפות לעברית, ונותנים שמות לשירים שהועתקו.", "en": "Insert a CD and get the track names, Hebrew first, then name the ripped files."}, "cat": "Windows 11", "pages": 3, "updated": 1796429417}, {"id": "guides-sync", "src": "מדריך עדכון מדריכים לאתר.pdf", "t": {"he": "עדכון מדריכים לאתר", "en": "Guides to website sync"}, "d": {"he": "כל PDF שמכניסים לתיקיית 'מדריכים' בשולחן העבודה עולה לבד לאתר.", "en": "Every PDF in the Desktop 'guides' folder goes up to the website by itself."}, "cat": "Windows 11", "pages": 3, "updated": 1796429416}, {"id": "vocal-remover", "src": "מדריך מסיר קולות.pdf", "t": {"he": "מסיר קולות: שירה, מנגינה וכלים", "en": "Vocal Remover: vocals, music and stems"}, "d": {"he": "הפרדת שירה ומנגינה, פיצול לכלים, סולם וקצב, BPM, חיתוך וחיבור. במחשב (GPU) ובאפליקציה לטלפון.", "en": "Split vocals and music, separate stems, pitch and tempo, BPM, cut and join. On PC (GPU) and in the phone app."}, "cat": "Windows 11", "pages": 9, "updated": 1796435200}, {"id": "feeder-export", "src": "מדריך גיבוי פידים מ-Feeder.pdf", "t": {"he": "גיבוי פידים מ-Feeder והעברה ל-FreshRSS", "en": "Back up Feeder feeds and move them to FreshRSS"}, "d": {"he": "מייצאים את כל הפידים לקובץ OPML אחד ושומרים גיבוי. אחר כך טוענים אותם ל-FreshRSS על ה-NAS.", "en": "Export all feeds to one OPML file, keep a backup, then load them into FreshRSS on the NAS."}, "cat": "NAS", "pages": 2, "updated": 1796492245}, {"id": "close-all", "src": "מדריך סגירת כל התוכנות.pdf", "t": {"he": "סגירת כל התוכנות בלחיצה", "en": "Close all programs in one click"}, "d": {"he": "איך סוגרים את כל התוכנות בלחיצה או ב-Ctrl+Alt+Q, ואיך שומרים תוכנות שלא ייסגרו.", "en": "How to close all programs with one click or Ctrl+Alt+Q, and keep the ones you want."}, "cat": "Windows 11", "pages": 3, "updated": 1796504918}, {"id": "pixel-root", "src": "מדריך root לפיקסל.pdf", "t": {"he": "root לפיקסל עם Magisk", "en": "Root a Pixel with Magisk"}, "d": {"he": "מדריך מצולם: הכנת הטלפון, האשף במחשב, הלחיצה ב-Magisk, root אחרי עדכון ופתרון בעיות.", "en": "Illustrated: phone prep, the PC wizard, patching in Magisk, re-root after updates and troubleshooting."}, "cat": "Android", "pages": 5, "updated": 1796504918}, {"id": "photo-combine", "src": "מדריך תמונה משותפת עם חברים.pdf", "t": {"he": "תמונה משותפת עם חברים", "en": "Combine friends into one photo"}, "d": {"he": "חותכים אנשים ב-Paint, מחברים ב-Canva, ומוסיפים טקסט בעברית, סמיילים ואימוג'ים. בחינם.", "en": "Cut people out in Paint, combine them in Canva, add Hebrew text, stickers and emojis. Free."}, "cat": "Windows 11", "pages": 4, "updated": 1796508518}, {"id": "pppoe-dialer", "src": "מדריך חייגן אינטרנט PPPoE.pdf", "t": {"he": "יצירת חייגן אינטרנט (PPPoE) עם שם משתמש וסיסמה", "en": "Create a PPPoE internet dialer with username and password"}, "d": {"he": "Windows 11: הגדרת חיבור פס רחב מהספק שלב אחר שלב, עם סימונים, קיצור דרך בשולחן העבודה ופתרון שגיאות 691/651/678.", "en": "Windows 11: set up an ISP broadband connection step by step, with markings, a desktop shortcut and fixes for errors 691/651/678."}, "cat": "Windows 11", "pages": 4, "updated": 1796857798}, {"id": "android-hotspot", "src": "מדריך נקודה חמה באנדרואיד.pdf", "t": {"he": "הפעלת נקודה חמה בטלפון אנדרואיד", "en": "Turn on a hotspot on an Android phone"}, "d": {"he": "שיתוף האינטרנט של הטלפון ב-Wi-Fi או בכבל USB, שלב אחר שלב עם סימונים: הפעלה, שם וסיסמה, כפתור מהיר, חיבור מחשב ופתרון בעיות.", "en": "Share your phone's internet over Wi-Fi or USB, step by step with markings: turning it on, name and password, quick tile, connecting a PC and troubleshooting."}, "cat": "Android", "pages": 4, "updated": 1796858273}, {"id": "thunderbird-instant-mail", "src": "מדריך התראה מיידית ב-Thunderbird.pdf", "t": {"he": "התראה מיידית על מייל חדש ב-Thunderbird", "en": "Instant new-mail alerts in Thunderbird"}, "d": {"he": "במקום התראה אחרי דקה-שתיים: הגדרות שרת, Get new messages (IDLE), בדיקה כל דקה, 5 חיבורים לשרת והפעלה מחדש. צילומי מסך אמיתיים עם סימונים.", "en": "Instead of a 1-2 minute delay: server settings, IDLE push, 1-minute checks, 5 server connections and a full restart. Real screenshots with markings."}, "cat": "Windows 11", "pages": 4, "updated": 1796859660}, {"id": "armoury-fan-backup", "src": "מדריך גיבוי עקומת מאווררים Armoury Crate.pdf", "t": {"he": "שמירת עקומת המאווררים של Armoury Crate לפני פירמוט", "en": "Keep your Armoury Crate fan curves across a clean Windows install"}, "d": {"he": "המחשב נשאר שקט גם אחרי פירמוט: גיבוי הגדרות Fan Xpert 4 בלחיצה, התקנה ושחזור אוטומטיים, וגיבוי ידני כרשת ביטחון. צילומי מסך עם סימונים.", "en": "Stay quiet after a reinstall: one-click backup of Fan Xpert 4 settings, automatic install and restore, plus a manual profile as a safety net. Screenshots with markings."}, "file": "downloads/armoury-fans.zip", "cat": "Windows 11", "pages": 3, "updated": 1796866167}, {"id": "rutorrent-edge-autologin", "src": "מדריך כניסה אוטומטית ל-ruTorrent ב-Edge.pdf", "t": {"he": "כניסה אוטומטית ל-ruTorrent ב-Edge", "en": "Automatic ruTorrent login in Edge"}, "d": {"he": "בלי להקליד שם משתמש וסיסמה בכל פעם: שמירה במנהל הסיסמאות של Edge, ומה עושים כש-RoboForm חוסם, עם סימנייה שנכנסת לבד. צילומי מסך עם סימונים.", "en": "Stop typing your username and password every time: Edge's password manager, and a self-logging-in bookmark when RoboForm blocks it. Screenshots with markings."}, "cat": "Windows 11", "pages": 3, "updated": 1796866167}, {"id": "bat-see-errors", "src": "מדריך קובץ BAT נסגר מיד.pdf", "t": {"he": "קובץ BAT נסגר מיד? כך רואים את השגיאה", "en": "BAT file closes instantly? See the error"}, "d": {"he": "מריצים את הקובץ מתוך חלון cmd שלא נסגר: Win+R, גרירה ו-Enter. השגיאה נשארת על המסך. עם דוגמה אמיתית מסומנת וטיפים.", "en": "Run the file from a cmd window that stays open: Win+R, drag and Enter, and the error stays on screen. Real marked example and tips."}, "cat": "Windows 11", "pages": 2, "updated": 1796868898}, {"id": "defender-disable", "src": "מדריך כיבוי Windows Defender.pdf", "t": {"he": "איך מכבים את Windows Defender", "en": "How to turn off Windows Defender"}, "d": {"he": "כיבוי זמני בלחיצה, הגנה מפני חבלה, כיבוי לטווח ארוך ב-Group Policy (Pro), מה עושים ב-Home, החרגת תיקייה במקום כיבוי והדלקה מחדש. עם הסברים ואזהרות.", "en": "Temporary off switch, Tamper Protection, long-term off via Group Policy (Pro), what to do on Home, folder exclusions instead, and turning it back on. With explanations and warnings."}, "cat": "Windows 11", "pages": 2, "updated": 1796869556}]
+[
+ {
+  "id": "fc27-hebrew-mod",
+  "src": "מדריך התקנת מוד FC 27 בעברית.pdf",
+  "t": {
+   "he": "התקנת מוד FC 27 בעברית (ליגת העל)",
+   "en": "Installing the FC 27 Hebrew mod (Israeli league)"
+  },
+  "d": {
+   "he": "עדכון ותיקון המשחק ב-EA App, סגירה מלאה של EA App, התקנת המוד, ומשחק במצב לא מקוון. עם צילומי מסך מסומנים ופתרון לשתי ההודעות שעוצרות את ההתקנה.",
+   "en": "Update and repair the game in EA App, fully close EA App, install the mod, and play offline. Marked screenshots and fixes for the two messages that stop the install."
+  },
+  "cat": "Windows 11",
+  "pages": 5,
+  "updated": 1796956824
+ },
+ {
+  "id": "shizuku-start",
+  "src": "מדריך הפעלת Shizuku.pdf",
+  "t": {
+   "he": "הפעלת Shizuku מהמחשב",
+   "en": "Start Shizuku from the PC"
+  },
+  "d": {
+   "he": "אחרי הפעלה מחדש של הטלפון: חיבור בכבל, אישור בטלפון, לחיצה על הקיצור, פתרון בעיות וחלופה אלחוטית.",
+   "en": "After a phone restart: plug in, approve on the phone, click the shortcut, troubleshooting and a wireless option."
+  },
+  "cat": "Android",
+  "pages": 5,
+  "updated": 1796706522
+ },
+ {
+  "id": "heb-sub-check",
+  "src": "מדריך בודק כתוביות בעברית.pdf",
+  "t": {
+   "he": "בודק כתוביות בעברית (תוסף ל-Edge)",
+   "en": "Hebrew subtitle checker (Edge extension)"
+  },
+  "d": {
+   "he": "בעמוד של טורנט רואים מיד אם יש כתוביות בעברית בוויזדום, בכתובית וב-OpenSubtitles, ואיזו גרסה מתאימה. לפני שמורידים.",
+   "en": "On any torrent page, see right away whether Wizdom, Ktuvit and OpenSubtitles have Hebrew subtitles, and which release matches. Before you download."
+  },
+  "file": "downloads/heb-sub-check.zip",
+  "cat": "Windows 11",
+  "pages": 3,
+  "updated": 1796606396
+ },
+ {
+  "id": "downloads-cleaner",
+  "src": "מדריך ניקוי טורנטים ו-NZB.pdf",
+  "t": {
+   "he": "ניקוי טורנטים ו-NZB מתיקיית ההורדות",
+   "en": "Clean .torrent and .nzb files from Downloads"
+  },
+  "d": {
+   "he": "סקריפט שמוצא את כל קובצי הטורנט וה-NZB שהצטברו בתיקיית ההורדות ומעביר אותם לסל המחזור, אחרי אישור.",
+   "en": "A script that finds every .torrent and .nzb file piled up in Downloads and moves them to the Recycle Bin after you confirm."
+  },
+  "warn": {
+   "he": "מוחק את כל קובצי ה-torrent וה-nzb בתיקיית ההורדות, גם כאלה שעוד לא הוספת לתוכנת ההורדות. הם עוברים לסל המחזור ואפשר לשחזר.",
+   "en": "Removes every .torrent and .nzb file in Downloads, including ones you haven't added yet. They go to the Recycle Bin and can be restored."
+  },
+  "file": "downloads/downloads-cleaner.zip",
+  "cat": "Windows 11",
+  "pages": 3,
+  "updated": 1796605453
+ },
+ {
+  "id": "ms-store-library",
+  "src": "מדריך ספריית Microsoft Store.pdf",
+  "t": {
+   "he": "כל האפליקציות שהורדתי וקניתי ב-Microsoft Store",
+   "en": "Your Microsoft Store library"
+  },
+  "d": {
+   "he": "איפה נמצאת הספרייה, איך מתקינים מחדש אפליקציות ישנות ואיפה רואים היסטוריית רכישות.",
+   "en": "Find the Library, reinstall old apps and see your purchase history."
+  },
+  "cat": "Windows 11",
+  "pages": 3,
+  "updated": 1796427601
+ },
+ {
+  "id": "windows-thumbnails",
+  "src": "מדריך תצוגת תמונות ממוזערות.pdf",
+  "t": {
+   "he": "תצוגת תמונות ממוזערות בתיקיות",
+   "en": "Large thumbnails in folders"
+  },
+  "d": {
+   "he": "איך לגרום לתיקיות של תמונות וסרטים להיפתח תמיד עם תצוגה מקדימה גדולה ב-Windows 11.",
+   "en": "Make photo and video folders always open with large previews in Windows 11."
+  },
+  "cat": "Windows 11",
+  "pages": 4,
+  "updated": 1796426461
+ },
+ {
+  "id": "call-recorder-shizuku",
+  "src": "מדריך_מקליט_שיחות.pdf",
+  "t": {
+   "he": "מקליט שיחות: ShizuCallRecorder + Shizuku",
+   "en": "Call recorder: ShizuCallRecorder + Shizuku"
+  },
+  "d": {
+   "he": "התקנה והגדרה חד-פעמית, כדי שהמקליט ימשיך לעבוד גם אחרי הפעלה מחדש של הטלפון.",
+   "en": "One-time setup so the call recorder keeps working after the phone restarts."
+  },
+  "cat": "Android",
+  "pages": 5,
+  "updated": 1796106227
+ },
+ {
+  "id": "lightshot-hotkey",
+  "src": "מדריך-Lightshot.pdf",
+  "t": {
+   "he": "Lightshot שתמיד עובד עם המקש",
+   "en": "Lightshot that always works with the hotkey"
+  },
+  "d": {
+   "he": "איך לגרום ל-Lightshot להיפתח במקש PgUp תמיד, גם מעל תוכנות שרצות כמנהל.",
+   "en": "Make Lightshot open with PgUp every time, even over apps running as admin."
+  },
+  "cat": "Windows 11",
+  "pages": 9,
+  "updated": 1795821206
+ },
+ {
+  "id": "vidcoder-4k-atmos-hebdub",
+  "src": "מדריך VidCoder - 4K Atmos HebDub.pdf",
+  "t": {
+   "he": "VidCoder: סרט 4K עם Atmos וקובץ HebDub",
+   "en": "VidCoder: 4K movie with Atmos and HebDub"
+  },
+  "d": {
+   "he": "הגדרות קבועות לקידוד סרטים מדובבים: אודיו באיכות מקורית, ערוץ גיבוי ושם קובץ אוטומטי.",
+   "en": "Fixed settings for dubbed movies: original-quality audio, a backup track and automatic file names."
+  },
+  "cat": "Windows 11",
+  "pages": 5,
+  "updated": 1795562941
+ },
+ {
+  "id": "torrent-rar-cleaner",
+  "src": "מדריך Torrent & RAR Cleaner.pdf",
+  "t": {
+   "he": "ניקוי טורנטים ו-RAR",
+   "en": "Torrent & RAR Cleaner"
+  },
+  "d": {
+   "he": "מסירים טורנטים שהסתיימו מ-qBittorrent ומוחקים קובצי RAR שכבר חולצו.",
+   "en": "Remove finished torrents from qBittorrent and delete RAR files that were already extracted."
+  },
+  "cat": "Windows 11",
+  "pages": 4,
+  "updated": 1796429419
+ },
+ {
+  "id": "ringtone-maker",
+  "src": "מדריך יוצר צלילים.pdf",
+  "t": {
+   "he": "יוצר צלילים להתראות",
+   "en": "Ringtone maker"
+  },
+  "d": {
+   "he": "הופכים קטע מיוטיוב, כמו משפט מסרט או שנייה משיר, לצליל התראה בוואטסאפ.",
+   "en": "Turn a YouTube clip into a WhatsApp notification sound."
+  },
+  "cat": "Windows 11",
+  "pages": 2,
+  "updated": 1796429418
+ },
+ {
+  "id": "cd-identify",
+  "src": "מדריך זיהוי דיסקים.pdf",
+  "t": {
+   "he": "זיהוי דיסקים ושמות שירים",
+   "en": "CD identification"
+  },
+  "d": {
+   "he": "מכניסים דיסק לצורב ומקבלים את שמות השירים, עם עדיפות לעברית, ונותנים שמות לשירים שהועתקו.",
+   "en": "Insert a CD and get the track names, Hebrew first, then name the ripped files."
+  },
+  "cat": "Windows 11",
+  "pages": 3,
+  "updated": 1796429417
+ },
+ {
+  "id": "guides-sync",
+  "src": "מדריך עדכון מדריכים לאתר.pdf",
+  "t": {
+   "he": "עדכון מדריכים לאתר",
+   "en": "Guides to website sync"
+  },
+  "d": {
+   "he": "כל PDF שמכניסים לתיקיית 'מדריכים' בשולחן העבודה עולה לבד לאתר.",
+   "en": "Every PDF in the Desktop 'guides' folder goes up to the website by itself."
+  },
+  "cat": "Windows 11",
+  "pages": 3,
+  "updated": 1796429416
+ },
+ {
+  "id": "vocal-remover",
+  "src": "מדריך מסיר קולות.pdf",
+  "t": {
+   "he": "מסיר קולות: שירה, מנגינה וכלים",
+   "en": "Vocal Remover: vocals, music and stems"
+  },
+  "d": {
+   "he": "הפרדת שירה ומנגינה, פיצול לכלים, סולם וקצב, BPM, חיתוך וחיבור. במחשב (GPU) ובאפליקציה לטלפון.",
+   "en": "Split vocals and music, separate stems, pitch and tempo, BPM, cut and join. On PC (GPU) and in the phone app."
+  },
+  "cat": "Windows 11",
+  "pages": 9,
+  "updated": 1796435200
+ },
+ {
+  "id": "feeder-export",
+  "src": "מדריך גיבוי פידים מ-Feeder.pdf",
+  "t": {
+   "he": "גיבוי פידים מ-Feeder והעברה ל-FreshRSS",
+   "en": "Back up Feeder feeds and move them to FreshRSS"
+  },
+  "d": {
+   "he": "מייצאים את כל הפידים לקובץ OPML אחד ושומרים גיבוי. אחר כך טוענים אותם ל-FreshRSS על ה-NAS.",
+   "en": "Export all feeds to one OPML file, keep a backup, then load them into FreshRSS on the NAS."
+  },
+  "cat": "NAS",
+  "pages": 2,
+  "updated": 1796492245
+ },
+ {
+  "id": "close-all",
+  "src": "מדריך סגירת כל התוכנות.pdf",
+  "t": {
+   "he": "סגירת כל התוכנות בלחיצה",
+   "en": "Close all programs in one click"
+  },
+  "d": {
+   "he": "איך סוגרים את כל התוכנות בלחיצה או ב-Ctrl+Alt+Q, ואיך שומרים תוכנות שלא ייסגרו.",
+   "en": "How to close all programs with one click or Ctrl+Alt+Q, and keep the ones you want."
+  },
+  "cat": "Windows 11",
+  "pages": 3,
+  "updated": 1796504918
+ },
+ {
+  "id": "pixel-root",
+  "src": "מדריך root לפיקסל.pdf",
+  "t": {
+   "he": "root לפיקסל עם Magisk",
+   "en": "Root a Pixel with Magisk"
+  },
+  "d": {
+   "he": "מדריך מצולם: הכנת הטלפון, האשף במחשב, הלחיצה ב-Magisk, root אחרי עדכון ופתרון בעיות.",
+   "en": "Illustrated: phone prep, the PC wizard, patching in Magisk, re-root after updates and troubleshooting."
+  },
+  "cat": "Android",
+  "pages": 5,
+  "updated": 1796504918
+ },
+ {
+  "id": "photo-combine",
+  "src": "מדריך תמונה משותפת עם חברים.pdf",
+  "t": {
+   "he": "תמונה משותפת עם חברים",
+   "en": "Combine friends into one photo"
+  },
+  "d": {
+   "he": "חותכים אנשים ב-Paint, מחברים ב-Canva, ומוסיפים טקסט בעברית, סמיילים ואימוג'ים. בחינם.",
+   "en": "Cut people out in Paint, combine them in Canva, add Hebrew text, stickers and emojis. Free."
+  },
+  "cat": "Windows 11",
+  "pages": 4,
+  "updated": 1796508518
+ },
+ {
+  "id": "pppoe-dialer",
+  "src": "מדריך חייגן אינטרנט PPPoE.pdf",
+  "t": {
+   "he": "יצירת חייגן אינטרנט (PPPoE) עם שם משתמש וסיסמה",
+   "en": "Create a PPPoE internet dialer with username and password"
+  },
+  "d": {
+   "he": "Windows 11: הגדרת חיבור פס רחב מהספק שלב אחר שלב, עם סימונים, קיצור דרך בשולחן העבודה ופתרון שגיאות 691/651/678.",
+   "en": "Windows 11: set up an ISP broadband connection step by step, with markings, a desktop shortcut and fixes for errors 691/651/678."
+  },
+  "cat": "Windows 11",
+  "pages": 4,
+  "updated": 1796857798
+ },
+ {
+  "id": "android-hotspot",
+  "src": "מדריך נקודה חמה באנדרואיד.pdf",
+  "t": {
+   "he": "הפעלת נקודה חמה בטלפון אנדרואיד",
+   "en": "Turn on a hotspot on an Android phone"
+  },
+  "d": {
+   "he": "שיתוף האינטרנט של הטלפון ב-Wi-Fi או בכבל USB, שלב אחר שלב עם סימונים: הפעלה, שם וסיסמה, כפתור מהיר, חיבור מחשב ופתרון בעיות.",
+   "en": "Share your phone's internet over Wi-Fi or USB, step by step with markings: turning it on, name and password, quick tile, connecting a PC and troubleshooting."
+  },
+  "cat": "Android",
+  "pages": 4,
+  "updated": 1796858273
+ },
+ {
+  "id": "thunderbird-instant-mail",
+  "src": "מדריך התראה מיידית ב-Thunderbird.pdf",
+  "t": {
+   "he": "התראה מיידית על מייל חדש ב-Thunderbird",
+   "en": "Instant new-mail alerts in Thunderbird"
+  },
+  "d": {
+   "he": "במקום התראה אחרי דקה-שתיים: הגדרות שרת, Get new messages (IDLE), בדיקה כל דקה, 5 חיבורים לשרת והפעלה מחדש. צילומי מסך אמיתיים עם סימונים.",
+   "en": "Instead of a 1-2 minute delay: server settings, IDLE push, 1-minute checks, 5 server connections and a full restart. Real screenshots with markings."
+  },
+  "cat": "Windows 11",
+  "pages": 4,
+  "updated": 1796859660
+ },
+ {
+  "id": "armoury-fan-backup",
+  "src": "מדריך גיבוי עקומת מאווררים Armoury Crate.pdf",
+  "t": {
+   "he": "שמירת עקומת המאווררים של Armoury Crate לפני פירמוט",
+   "en": "Keep your Armoury Crate fan curves across a clean Windows install"
+  },
+  "d": {
+   "he": "המחשב נשאר שקט גם אחרי פירמוט: גיבוי הגדרות Fan Xpert 4 בלחיצה, התקנה ושחזור אוטומטיים, וגיבוי ידני כרשת ביטחון. צילומי מסך עם סימונים.",
+   "en": "Stay quiet after a reinstall: one-click backup of Fan Xpert 4 settings, automatic install and restore, plus a manual profile as a safety net. Screenshots with markings."
+  },
+  "file": "downloads/armoury-fans.zip",
+  "cat": "Windows 11",
+  "pages": 3,
+  "updated": 1796866167
+ },
+ {
+  "id": "rutorrent-edge-autologin",
+  "src": "מדריך כניסה אוטומטית ל-ruTorrent ב-Edge.pdf",
+  "t": {
+   "he": "כניסה אוטומטית ל-ruTorrent ב-Edge",
+   "en": "Automatic ruTorrent login in Edge"
+  },
+  "d": {
+   "he": "בלי להקליד שם משתמש וסיסמה בכל פעם: שמירה במנהל הסיסמאות של Edge, ומה עושים כש-RoboForm חוסם, עם סימנייה שנכנסת לבד. צילומי מסך עם סימונים.",
+   "en": "Stop typing your username and password every time: Edge's password manager, and a self-logging-in bookmark when RoboForm blocks it. Screenshots with markings."
+  },
+  "cat": "Windows 11",
+  "pages": 3,
+  "updated": 1796866167
+ },
+ {
+  "id": "bat-see-errors",
+  "src": "מדריך קובץ BAT נסגר מיד.pdf",
+  "t": {
+   "he": "קובץ BAT נסגר מיד? כך רואים את השגיאה",
+   "en": "BAT file closes instantly? See the error"
+  },
+  "d": {
+   "he": "מריצים את הקובץ מתוך חלון cmd שלא נסגר: Win+R, גרירה ו-Enter. השגיאה נשארת על המסך. עם דוגמה אמיתית מסומנת וטיפים.",
+   "en": "Run the file from a cmd window that stays open: Win+R, drag and Enter, and the error stays on screen. Real marked example and tips."
+  },
+  "cat": "Windows 11",
+  "pages": 2,
+  "updated": 1796868898
+ },
+ {
+  "id": "defender-disable",
+  "src": "מדריך כיבוי Windows Defender.pdf",
+  "t": {
+   "he": "איך מכבים את Windows Defender",
+   "en": "How to turn off Windows Defender"
+  },
+  "d": {
+   "he": "כיבוי זמני בלחיצה, הגנה מפני חבלה, כיבוי לטווח ארוך ב-Group Policy (Pro), מה עושים ב-Home, החרגת תיקייה במקום כיבוי והדלקה מחדש. עם הסברים ואזהרות.",
+   "en": "Temporary off switch, Tamper Protection, long-term off via Group Policy (Pro), what to do on Home, folder exclusions instead, and turning it back on. With explanations and warnings."
+  },
+  "cat": "Windows 11",
+  "pages": 2,
+  "updated": 1796869556
+ }
+]
