@@ -1,5 +1,20 @@
 [
  {
+  "id": "qbittorrent-update-popup",
+  "src": "מדריך כיבוי הודעת העדכון של qBittorrent.pdf",
+  "t": {
+   "he": "כיבוי הודעת העדכון של qBittorrent",
+   "en": "Turn off the qBittorrent update popup"
+  },
+  "d": {
+   "he": "ההודעה על גרסה חדשה קופצת כל פעם? מכבים אותה בהגדרות בכמה לחיצות. עם תמונות מסומנות.",
+   "en": "Does the new version message keep popping up? Turn it off in the settings in a few clicks. Marked images."
+  },
+  "cat": "Windows 11",
+  "pages": 2,
+  "updated": 1798254236
+ },
+ {
   "id": "emby-auto-setup",
   "src": "מדריך הקמה וגיבוי אוטומטיים של אמבי.pdf",
   "t": {
